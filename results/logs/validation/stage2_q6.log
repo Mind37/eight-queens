@@ -1,0 +1,12 @@
+k=1: 1 connected classes, 1 new polytopes computed, 1 denominator types, 0.0s (rays 0.0, tri 0.0, par 0.0, acc 0.0)
+k=2: 3 connected classes, 2 new polytopes computed, 2 denominator types, 0.0s (rays 0.0, tri 0.0, par 0.0, acc 0.0)
+k=3: 10 connected classes, 7 new polytopes computed, 7 denominator types, 0.0s (rays 0.0, tri 0.0, par 0.0, acc 0.0)
+k=4: 63 connected classes, 45 new polytopes computed, 21 denominator types, 0.5s (rays 0.0, tri 0.0, par 0.4, acc 0.0)
+k=5: 509 connected classes, 363 new polytopes computed, 128 denominator types, 14.4s (rays 0.2, tri 0.5, par 12.4, acc 0.0)
+k=6: 7283 connected classes, 5364 new polytopes computed, 927 denominator types, 691.0s (rays 4.3, tri 17.5, par 633.3, acc 2.0)
+q=2: period bound P=1, compared n=0..5: MATCH  (a_q(n) for n=1..12: [0, 0, 8, 44, 140])
+q=3: period bound P=2, compared n=0..14: MATCH  (a_q(n) for n=1..12: [0, 0, 0, 24, 204, 1024, 3628, 10320, 25096, 54400, 107880, 199400])
+q=4: period bound P=6, compared n=0..54: MATCH  (a_q(n) for n=1..12: [0, 0, 0, 2, 82, 982, 7002, 34568, 131248, 412596, 1123832, 2739386])
+q=5: period bound P=60, compared n=0..660: MATCH  (a_q(n) for n=1..12: [0, 0, 0, 0, 10, 248, 4618, 46736, 310496, 1535440, 6110256, 20609544])
+q=6: period bound P=840, compared n=0..10920: MATCH  (a_q(n) for n=1..12: [0, 0, 0, 0, 0, 4, 832, 22708, 312956, 2716096, 17117832, 84871680])
+STAGE 2 (q<=6): ALL MATCH

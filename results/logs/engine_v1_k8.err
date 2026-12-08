@@ -1,0 +1,20 @@
+settings: pull=high, yseed=1
+k=8: 3683371 connected classes -> 2945135 distinct polytopes (12.8s)
+     5150.62 real     49069.96 user       124.34 sys
+          1814953984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              813441  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  20  voluntary context switches
+            31816555  involuntary context switches
+     536763369503357  instructions retired
+     158968346430785  cycles elapsed
+          2145077600  peak memory footprint

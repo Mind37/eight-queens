@@ -1,0 +1,25 @@
+k=1: 1 connected classes, 1 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 1 -> PASS
+   chi_1(t) = +1t^2
+   connected classes by dimension: {2: 1}
+k=2: 3 connected classes, 5 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_2(t) = +1t^4 -4t^3 +3t^2
+   connected classes by dimension: {2: 1, 3: 2}
+k=3: 10 connected classes, 77 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_3(t) = +1t^6 -12t^5 +53t^4 -96t^3 +54t^2
+   connected classes by dimension: {2: 1, 3: 4, 4: 5}
+k=4: 63 connected classes, 2613 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_4(t) = +1t^8 -24t^7 +242t^6 -1296t^5 +3807t^4 -5568t^3 +2838t^2
+   connected classes by dimension: {2: 1, 3: 16, 4: 30, 5: 16}
+k=5: 509 connected classes, 160165 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_5(t) = +1t^10 -40t^9 +710t^8 -7280t^7 +46911t^6 -192720t^5 +484050t^4 -652320t^3 +320688t^2
+   connected classes by dimension: {2: 1, 3: 70, 4: 207, 5: 172, 6: 59}
+k=6: 7283 connected classes, 15919769 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_6(t) = +1t^12 -60t^11 +1645t^10 -27120t^9 +297361t^8 -2260620t^7 +12016755t^6 -43747560t^5 +102638238t^4 -134523360t^3 +65604720t^2
+   connected classes by dimension: {2: 1, 3: 690, 4: 2413, 5: 2600, 6: 1297, 7: 282}
+k=7: 142308 connected classes, 2381640049 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_7(t) = +1t^14 -84t^13 +3283t^12 -78960t^11 +1301671t^10 -15491364t^9 +136378833t^8 -893379480t^7 +4307021208t^6 -14795589312t^5 +33823810524t^4 -44310188160t^3 +21746211840t^2
+   connected classes by dimension: {2: 1, 3: 11084, 4: 40725, 5: 49566, 6: 29805, 7: 9652, 8: 1475}
+k=8: 3683371 connected classes, 508805418417 labelled connected flats, mu sign/integrality failures 0, chi alternates True, chi(1) = 0 -> PASS
+   chi_8(t) = +1t^16 -112t^15 +5908t^14 -194656t^13 +4477690t^12 -76107472t^11 +986064768t^10 -9894301536t^9 +77241893337t^8 -466336764096t^7 +2137208308284t^6 -7162344956928t^5 +16330624564572t^4 -21713740534080t^3 +10806327544320t^2
+   connected classes by dimension: {2: 1, 3: 259078, 4: 957775, 5: 1234782, 6: 823552, 7: 323940, 8: 75635, 9: 8608}
+ALL PASS

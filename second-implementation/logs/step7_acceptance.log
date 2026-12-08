@@ -1,0 +1,9 @@
+series a_8(1..21) vs reference/q8_terms.txt: MATCH
+gamma_0 = 1/40320  (CHZ 1/40320), (-1)^n part 0: OK
+gamma_1 = -1/432  (CHZ -1/432), (-1)^n part 0: OK
+gamma_2 = 221/2160  (CHZ 221/2160), (-1)^n part 0: OK
+gamma_3 = -18439/6480  (CHZ -18439/6480), (-1)^n part 0: OK
+gamma_4 = 1084549/19440, (-1)^n part 0: constant OK
+gamma_5 = -883967/1080 + 1/480*(-1)^n: period 2
+other roots with multiplicity > 11: none
+ACCEPTANCE PASS

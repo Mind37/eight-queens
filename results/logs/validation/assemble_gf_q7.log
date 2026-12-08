@@ -1,0 +1,11 @@
+q=7: largest vertex denominator per k: [1, 1, 2, 3, 5, 8, 13]
+  possible pole orders R = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]; D_bound = prod Phi_d^15, degree 870
+  a_7(n), n = 0..15: [0, 0, 0, 0, 0, 0, 0, 40, 3192, 119180, 2119176, 23636352, 186506000, 1131544008, 5613017128, 23670094984]
+  D_bound * S vanishes in degrees 871..1742: True
+  REDUCED: deg D = 197, deg P = 196
+  cyclotomic exponents: {1: 15, 2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 7: 4, 8: 4, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+  Kotesovec conjecture: {1: 15, 2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 7: 4, 8: 4, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+  least recurrence order = deg D = 197; conjecture CONFIRMED
+  lowest terms: verified (no Phi_d of D divides P, exact integer division)
+  identical to the reference P/D: True
+  wrote result_q7.json

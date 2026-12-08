@@ -1,0 +1,9 @@
+    1475
+parents sampled 25 of 1475, children 5689 -> estimated classes 335651 (gen 0.6s, 22.56 ms/parent)
+dim 6: 1853 polytopes, avg verts 70, avg simplices 1038, avg faces 24733, avg points 86645, avg 0.033s, max 0.20s, maxden 15
+dim 7: 2514 polytopes, avg verts 108, avg simplices 4716, avg faces 167891, avg points 445519, avg 0.115s, max 1.50s, maxden 14
+dim 8: 1139 polytopes, avg verts 159, avg simplices 21691, avg faces 1160089, avg points 2284963, avg 0.503s, max 7.72s, maxden 8
+dim 9: 183 polytopes, avg verts 271, avg simplices 137237, avg faces 10881275, avg points 15512959, avg 4.799s, max 12.48s, maxden 4
+sample thread-seconds 1802.4 -> projected total thread-seconds 106342 (3.0 h on 10 threads)
+
+[exited with code 0]

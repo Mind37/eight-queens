@@ -1,0 +1,8 @@
+k=1: classes of all flats 1, connected classes 1, labelled flats 1, labelled connected flats 1  (brute force: 1 OK)
+k=2: classes of all flats 4, connected classes 3, labelled flats 6, labelled connected flats 5  (brute force: 6 OK)
+k=3: classes of all flats 14, connected classes 10, labelled flats 93, labelled connected flats 77  (brute force: 93 OK)
+k=4: classes of all flats 85, connected classes 63, labelled flats 3027, labelled connected flats 2613  (brute force: 3027 OK)
+k=5: classes of all flats 632, connected classes 509, labelled flats 178276, labelled connected flats 160165  (brute force: 178276 OK)
+k=6: classes of all flats 8274, connected classes 7283, labelled flats 17202935, labelled connected flats 15919769
+k=7: classes of all flats 154011, connected classes 142308, labelled flats 2522481093, labelled connected flats 2381640049
+k=8: classes of all flats 3886592, connected classes 3683371, labelled flats 531693817124, labelled connected flats 508805418417

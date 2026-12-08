@@ -1,0 +1,8 @@
+  C_1: bound deg 3, BM on 6 terms -> deg D = 3, deg P = 2, verified on 47 terms (0.0s); D = {1: 3}
+  C_2: bound deg 4, BM on 8 terms -> deg D = 4, deg P = 3, verified on 49 terms (0.0s); D = {1: 4}
+  C_3: bound deg 7, BM on 14 terms -> deg D = 7, deg P = 6, verified on 55 terms (0.0s); D = {1: 5, 2: 2}
+q=3: bound multiplicities {1: 7, 2: 2}; deg D_bound = 9
+  a_3(0..12) = [0, 0, 0, 0, 24, 204, 1024, 3628, 10320, 25096, 54400, 107880, 199400]
+  a_3: bound deg 9, BM on 18 terms -> deg D = 9, deg P = 8, verified on 59 terms (0.0s); D = {1: 7, 2: 2}
+  reference reference/gf_q3.txt: MATCH
+  total 0.0s

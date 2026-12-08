@@ -1,0 +1,13 @@
+q=8 M=4762: |N_q(n)| < 2^195.5, using 5 primes
+primes below 1152921504606846975
+wrote residues_q8_v1.txt
+q=8: largest vertex denominator per k: [1, 1, 2, 3, 5, 8, 13, 21]
+  possible pole orders R = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]; D_bound = prod Phi_d^17, degree 2380
+  a_8(n), n = 0..15: [0, 0, 0, 0, 0, 0, 0, 0, 92, 13848, 636524, 14803480, 207667564, 2008758532, 14752426528, 87154016752]
+  D_bound * S vanishes in degrees 2381..4762: True
+  REDUCED: deg D = 477, deg P = 476
+  cyclotomic exponents: {1: 17, 2: 12, 3: 10, 4: 8, 5: 8, 6: 6, 7: 6, 8: 6, 9: 4, 10: 4, 11: 4, 12: 4, 13: 4, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2}
+  Kotesovec conjecture: {1: 17, 2: 12, 3: 10, 4: 8, 5: 8, 6: 6, 7: 6, 8: 6, 9: 4, 10: 4, 11: 4, 12: 4, 13: 4, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2}
+  least recurrence order = deg D = 477; conjecture CONFIRMED
+  lowest terms: verified (no Phi_d of D divides P, exact integer division)
+  wrote result_q8_v1.json

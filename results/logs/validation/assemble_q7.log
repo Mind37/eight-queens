@@ -1,0 +1,10 @@
+q=7: period bound P=360360, comparing n=0..5405400
+  |N_q(n) - q! a_q(n)| < 2^327.4; using 6 primes of ~61 bits
+  p = 2305843009213693951: match
+  p = 2305843009213693921: match
+  p = 2305843009213693907: match
+  p = 2305843009213693723: match
+  p = 2305843009213693693: match
+  p = 2305843009213693669: match
+  product of primes 2^366.0 vs bound 2^327.4
+EXACT MATCH for n = 0..T: generating functions equal

@@ -1,0 +1,7 @@
+  C_1: bound deg 3, BM on 6 terms -> deg D = 3, deg P = 2, verified on 47 terms (0.0s); D = {1: 3}
+  C_2: bound deg 4, BM on 8 terms -> deg D = 4, deg P = 3, verified on 49 terms (0.0s); D = {1: 4}
+q=2: bound multiplicities {1: 5}; deg D_bound = 5
+  a_2(0..12) = [0, 0, 0, 8, 44, 140, 340, 700, 1288, 2184, 3480, 5280, 7700]
+  a_2: bound deg 5, BM on 10 terms -> deg D = 5, deg P = 4, verified on 51 terms (0.0s); D = {1: 5}
+  reference reference/gf_q2.txt: MATCH
+  total 0.0s

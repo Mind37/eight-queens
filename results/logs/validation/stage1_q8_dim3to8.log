@@ -1,0 +1,26 @@
+dim 2: rays 4, simplices 2, sum|det| 2, max den 1, 0.00s (rays 0.00, tri 0.00, par 0.00, acc 0.00)  t<= 12: MATCH
+dim 3: rays 8, simplices 6, sum|det| 8, max den 6, 0.00s (rays 0.00, tri 0.00, par 0.00, acc 0.00)  t<= 12: MATCH
+dim 3: rays 8, simplices 6, sum|det| 10, max den 6, 0.00s (rays 0.00, tri 0.00, par 0.00, acc 0.00)  t<= 12: MATCH
+dim 3: rays 8, simplices 6, sum|det| 8, max den 7, 0.00s (rays 0.00, tri 0.00, par 0.00, acc 0.00)  t<= 12: MATCH
+dim 3: rays 8, simplices 6, sum|det| 12, max den 10, 0.00s (rays 0.00, tri 0.00, par 0.00, acc 0.00)  t<= 12: MATCH
+dim 4: rays 20, simplices 30, sum|det| 49, max den 3, 0.01s (rays 0.00, tri 0.00, par 0.01, acc 0.00)  t<= 10: MATCH
+dim 4: rays 20, simplices 32, sum|det| 34, max den 4, 0.01s (rays 0.00, tri 0.00, par 0.01, acc 0.00)  t<= 10: MATCH
+dim 4: rays 20, simplices 32, sum|det| 154, max den 15, 0.01s (rays 0.00, tri 0.00, par 0.01, acc 0.00)  t<= 10: MATCH
+dim 4: rays 18, simplices 27, sum|det| 111, max den 9, 0.01s (rays 0.00, tri 0.00, par 0.01, acc 0.00)  t<= 10: MATCH
+dim 5: rays 32, simplices 139, sum|det| 602, max den 4, 0.06s (rays 0.00, tri 0.00, par 0.06, acc 0.00)  t<= 8: MATCH
+dim 5: rays 46, simplices 177, sum|det| 7236, max den 8, 0.08s (rays 0.00, tri 0.00, par 0.08, acc 0.00)  t<= 8: MATCH
+dim 5: rays 32, simplices 116, sum|det| 270, max den 5, 0.05s (rays 0.00, tri 0.00, par 0.04, acc 0.00)  t<= 8: MATCH
+dim 5: rays 18, simplices 54, sum|det| 54, max den 1, 0.01s (rays 0.00, tri 0.00, par 0.01, acc 0.00)  t<= 8: MATCH
+dim 6: rays 36, simplices 300, sum|det| 648, max den 2, 0.12s (rays 0.00, tri 0.01, par 0.11, acc 0.00)  t<= 6: MATCH
+dim 6: rays 80, simplices 1200, sum|det| 20243, max den 6, 0.70s (rays 0.00, tri 0.02, par 0.68, acc 0.00)  t<= 6: MATCH
+dim 6: rays 44, simplices 516, sum|det| 1609, max den 2, 0.26s (rays 0.00, tri 0.01, par 0.25, acc 0.00)  t<= 6: MATCH
+dim 6: rays 44, simplices 390, sum|det| 503, max den 2, 0.15s (rays 0.00, tri 0.01, par 0.15, acc 0.00)  t<= 6: MATCH
+dim 7: rays 212, simplices 9380, sum|det| 161779, max den 7, 6.65s (rays 0.01, tri 0.08, par 6.54, acc 0.03)  t<= 5: MATCH
+dim 7: rays 116, simplices 4431, sum|det| 27904, max den 4, 3.19s (rays 0.00, tri 0.05, par 3.13, acc 0.01)  t<= 5: MATCH
+dim 7: rays 90, simplices 2875, sum|det| 4567, max den 2, 1.84s (rays 0.00, tri 0.03, par 1.80, acc 0.00)  t<= 5: MATCH
+dim 7: rays 88, simplices 3189, sum|det| 16236, max den 4, 2.52s (rays 0.00, tri 0.04, par 2.46, acc 0.01)  t<= 5: MATCH
+dim 8: rays 160, simplices 20832, sum|det| 71592, max den 2, 12.13s (rays 0.01, tri 0.10, par 12.00, acc 0.03)  t<= 4: MATCH
+dim 8: rays 312, simplices 67872, sum|det| 18330596, max den 4, 88.57s (rays 0.01, tri 0.27, par 86.84, acc 1.44)  t<= 4: MATCH
+dim 8: rays 160, simplices 20384, sum|det| 67680, max den 2, 13.43s (rays 0.01, tri 0.12, par 13.27, acc 0.03)  t<= 4: MATCH
+dim 8: rays 240, simplices 40400, sum|det| 261793, max den 2, 38.13s (rays 0.01, tri 0.22, par 37.82, acc 0.07)  t<= 4: MATCH
+ALL MATCH

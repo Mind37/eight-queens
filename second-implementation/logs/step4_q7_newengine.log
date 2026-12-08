@@ -1,0 +1,12 @@
+  C_1: bound deg 3, BM on 6 terms -> deg D = 3, deg P = 2, verified on 47 terms (0.0s); D = {1: 3}
+  C_2: bound deg 4, BM on 8 terms -> deg D = 4, deg P = 3, verified on 49 terms (0.0s); D = {1: 4}
+  C_3: bound deg 7, BM on 14 terms -> deg D = 7, deg P = 6, verified on 55 terms (0.0s); D = {1: 5, 2: 2}
+  C_4: bound deg 13, BM on 26 terms -> deg D = 13, deg P = 12, verified on 67 terms (0.0s); D = {1: 6, 2: 3, 3: 2}
+  C_5: bound deg 40, BM on 80 terms -> deg D = 29, deg P = 28, verified on 121 terms (0.0s); D = {1: 7, 2: 4, 3: 3, 4: 2, 5: 2}
+  C_6: bound deg 165, BM on 330 terms -> deg D = 63, deg P = 62, verified on 371 terms (0.0s); D = {1: 8, 2: 5, 3: 4, 4: 3, 5: 3, 6: 2, 7: 2, 8: 2}
+  C_7: bound deg 1704, BM on 3408 terms -> deg D = 157, deg P = 156, verified on 3449 terms (1.3s); D = {1: 9, 2: 6, 3: 5, 4: 4, 5: 4, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+q=7: bound multiplicities {1: 15, 2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 7: 4, 8: 4, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}; deg D_bound = 197
+  a_7(0..12) = [0, 0, 0, 0, 0, 0, 0, 40, 3192, 119180, 2119176, 23636352, 186506000]
+  a_7: bound deg 197, BM on 394 terms -> deg D = 197, deg P = 196, verified on 435 terms (3.7s); D = {1: 15, 2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 7: 4, 8: 4, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+  reference reference/gf_q7.txt: MATCH
+  total 26.9s

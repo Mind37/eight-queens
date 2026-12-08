@@ -1,0 +1,3 @@
+dim 9: rays 216, simplices 125865, sum|det| 821068, max den 2, 116.03s (rays 0.03, tri 0.51, par 115.25, acc 0.23)  t<= 3: MATCH
+dim 9: rays 304, simplices 166014, sum|det| 1728208, max den 4, 160.53s (rays 0.02, tri 0.62, par 159.53, acc 0.35)  t<= 3: MATCH
+ALL MATCH

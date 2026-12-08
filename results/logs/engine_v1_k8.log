@@ -1,0 +1,11 @@
+k=8: 2945135 polytopes computed, 5631951593 simplices, 148484171901 parallelepiped points, max vertex denominator 21
+  CPU seconds by phase: rays 223.50, triangulation 3855.42, parallelepipeds 46868.15, accumulation 105.26; wall 5149.3 s
+  dim	count	CPU s/poly	simplices/poly	points/poly	rays/poly	max den
+  2	1	0.0000	2	2	4	1
+  3	202126	0.0001	6	33	8	21
+  4	748221	0.0003	33	405	18	21
+  5	976976	0.0014	176	4101	36	20
+  6	667778	0.0081	951	33194	65	17
+  7	273356	0.0479	5253	200212	111	14
+  8	68069	0.2745	29009	783512	177	10
+  9	8608	1.4549	161330	1619391	276	4

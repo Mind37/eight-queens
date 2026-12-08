@@ -1,0 +1,41 @@
+k=1: classes per rank [1], total 1, cover computations 0, 0.0s
+  mu computed for 0 classes; class incidences 0; integrality failures 0
+  labelled check k=1: 1 labelled flats, orbit sum 1, mu mismatches 0
+  connected classes 1; multiplicativity failures 0
+  C_1(n), n=1..7: [1, 4, 9, 16, 25, 36, 49]  (max connected dim 2, 0.0s)
+k=2: classes per rank [1, 2, 1], total 4, cover computations 6, 0.0s
+  mu computed for 3 classes; class incidences 4; integrality failures 0
+  labelled check k=2: 6 labelled flats, orbit sum 6, mu mismatches 0
+  connected classes 3; multiplicativity failures 0
+  C_2(n), n=1..7: [-1, -16, -65, -168, -345, -616, -1001]  (max connected dim 3, 0.0s)
+k=3: classes per rank [1, 2, 6, 4, 1], total 14, cover computations 54, 0.0s
+  mu computed for 13 classes; class incidences 26; integrality failures 0
+  labelled check k=3: 93 labelled flats, orbit sum 93, mu mismatches 0
+  connected classes 10; multiplicativity failures 0
+  C_3(n), n=1..7: [2, 128, 1026, 4112, 11474, 26016, 51266]  (max connected dim 4, 0.0s)
+k=4: classes per rank [1, 2, 11, 22, 32, 16, 1], total 85, cover computations 558, 0.1s
+  mu computed for 84 classes; class incidences 314; integrality failures 0
+  labelled check k=4: 3027 labelled flats, orbit sum 3027, mu mismatches 0
+  connected classes 63; multiplicativity failures 0
+  C_4(n), n=1..7: [-6, -1536, -24582, -155280, -599382, -1750704, -4230486]  (max connected dim 5, 0.0s)
+k=5: classes per rank [1, 2, 11, 36, 108, 194, 209, 70, 1], total 632, cover computations 5990, 1.1s
+  mu computed for 631 classes; class incidences 4304; integrality failures 0
+  connected classes 509; multiplicativity failures 0
+  C_5(n), n=1..7: [24, 24576, 786456, 7862784, 42303000, 160276224, 478019736]  (max connected dim 6, 0.7s)
+k=6: classes per rank [1, 2, 11, 44, 189, 618, 1610, 2692, 2416, 690, 1], total 8274, cover computations 102546, 32.0s
+  mu computed for 8273 classes; class incidences 86584; integrality failures 0
+  connected classes 7283; multiplicativity failures 0
+  C_6(n), n=1..7: [-120, -491520, -31457400, -498257280, -3746682360, -18471835200, -68233088760]  (max connected dim 7, 30.4s)
+q=1: exp-formula N [1, 4, 9, 16, 25, 36, 49]
+      brute force [1, 4, 9, 16, 25, 36, 49]  MATCH
+q=2: exp-formula N [0, 0, 16, 88, 280, 680, 1400]
+      brute force [0, 0, 16, 88, 280, 680, 1400]  MATCH
+q=3: exp-formula N [0, 0, 0, 144, 1224, 6144, 21768]
+      brute force [0, 0, 0, 144, 1224, 6144, 21768]  MATCH
+q=4: exp-formula N [0, 0, 0, 48, 1968, 23568, 168048]
+      brute force [0, 0, 0, 48, 1968, 23568, 168048]  MATCH
+q=5: exp-formula N [0, 0, 0, 0, 1200, 29760, 554160]
+      brute force [0, 0, 0, 0, 1200, 29760, 554160]  MATCH
+q=6: exp-formula N [0, 0, 0, 0, 0, 2880, 599040]
+      brute force [0, 0, 0, 0, 0, 2880, 599040]  MATCH
+ALL CHECKS PASSED

@@ -1,0 +1,44 @@
+    k=7 rank 1: 2 classes, covers so far 84, 0s, peak RSS 0.01 GB
+    k=7 rank 2: 11 classes, covers so far 236, 0s, peak RSS 0.01 GB
+    k=7 rank 3: 44 classes, covers so far 976, 0s, peak RSS 0.01 GB
+    k=7 rank 4: 223 classes, covers so far 3596, 0s, peak RSS 0.01 GB
+    k=7 rank 5: 996 classes, covers so far 15092, 0s, peak RSS 0.01 GB
+    k=7 rank 6: 4145 classes, covers so far 58812, 0s, peak RSS 0.01 GB
+    k=7 rank 7: 13604 classes, covers so far 209686, 0s, peak RSS 0.02 GB
+    k=7 rank 8: 32824 classes, covers so far 605880, 0s, peak RSS 0.04 GB
+    k=7 rank 9: 50348 classes, covers so far 1325446, 1s, peak RSS 0.08 GB
+    k=7 rank 10: 40728 classes, covers so far 2069172, 1s, peak RSS 0.12 GB
+    k=7 rank 11: 11084 classes, covers so far 2382644, 2s, peak RSS 0.13 GB
+    k=7 rank 12: 1 classes, covers so far 2393728, 2s, peak RSS 0.13 GB
+    k=8 rank 1: 2 classes, covers so far 112, 0s, peak RSS 0.16 GB
+    k=8 rank 2: 11 classes, covers so far 318, 0s, peak RSS 0.16 GB
+    k=8 rank 3: 44 classes, covers so far 1342, 0s, peak RSS 0.16 GB
+    k=8 rank 4: 237 classes, covers so far 5054, 0s, peak RSS 0.16 GB
+    k=8 rank 5: 1202 classes, covers so far 22942, 0s, peak RSS 0.16 GB
+    k=8 rank 6: 6423 classes, covers so far 103332, 0s, peak RSS 0.16 GB
+    k=8 rank 7: 30704 classes, covers so far 478490, 0s, peak RSS 0.17 GB
+    k=8 rank 8: 124566 classes, covers so far 2018246, 2s, peak RSS 0.23 GB
+    k=8 rank 9: 389480 classes, covers so far 7250516, 5s, peak RSS 0.55 GB
+    k=8 rank 10: 870416 classes, covers so far 20465146, 15s, peak RSS 1.14 GB
+    k=8 rank 11: 1246648 classes, covers so far 42955000, 33s, peak RSS 1.68 GB
+    k=8 rank 12: 957779 classes, covers so far 64942914, 55s, peak RSS 1.88 GB
+    k=8 rank 13: 259078 classes, covers so far 73831954, 87s, peak RSS 1.88 GB
+    k=8 rank 14: 1 classes, covers so far 74091032, 242s, peak RSS 1.88 GB
+      256.88 real      1821.93 user         7.24 sys
+          2591064064  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              902192  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 108  voluntary context switches
+             1428983  involuntary context switches
+      26904477189527  instructions retired
+       5864377535560  cycles elapsed
+          2689699464  peak memory footprint

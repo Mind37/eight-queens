@@ -1,0 +1,12 @@
+# binaries and large regenerated files
+cpp/canon_flats_cpp
+cpp/ehrhart_engine
+cpp/assemble_gf
+cpp/reduce_stats
+checks/count_direct
+second-implementation/bin/
+second-implementation/data/
+classes_q*.tsv
+residues_q*.txt
+.DS_Store
+__pycache__/

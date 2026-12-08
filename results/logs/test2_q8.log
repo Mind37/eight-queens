@@ -1,0 +1,33 @@
+k=1: classes per rank [1], total 1, connected 1
+  cover computations 0, class incidences 0, labelled flats (orbit sum) 1
+  integrality failures 0, multiplicativity failures 0, mu(top) 1
+  time: enumerate 0.0s, total 0.0s, peak RSS 0.00 GB
+k=2: classes per rank [1, 2, 1], total 4, connected 3
+  cover computations 6, class incidences 4, labelled flats (orbit sum) 6
+  integrality failures 0, multiplicativity failures 0, mu(top) 3
+  time: enumerate 0.0s, total 0.0s, peak RSS 0.00 GB
+k=3: classes per rank [1, 2, 6, 4, 1], total 14, connected 10
+  cover computations 54, class incidences 26, labelled flats (orbit sum) 93
+  integrality failures 0, multiplicativity failures 0, mu(top) 54
+  time: enumerate 0.0s, total 0.0s, peak RSS 0.00 GB
+k=4: classes per rank [1, 2, 11, 22, 32, 16, 1], total 85, connected 63
+  cover computations 558, class incidences 314, labelled flats (orbit sum) 3027
+  integrality failures 0, multiplicativity failures 0, mu(top) 2838
+  time: enumerate 0.0s, total 0.0s, peak RSS 0.00 GB
+k=5: classes per rank [1, 2, 11, 36, 108, 194, 209, 70, 1], total 632, connected 509
+  cover computations 5990, class incidences 4304, labelled flats (orbit sum) 178276
+  integrality failures 0, multiplicativity failures 0, mu(top) 320688
+  time: enumerate 0.0s, total 0.0s, peak RSS 0.00 GB
+k=6: classes per rank [1, 2, 11, 44, 189, 618, 1610, 2692, 2416, 690, 1], total 8274, connected 7283
+  cover computations 102546, class incidences 86584, labelled flats (orbit sum) 17202935
+  integrality failures 0, multiplicativity failures 0, mu(top) 65604720
+  time: enumerate 0.1s, total 0.1s, peak RSS 0.01 GB
+k=7: classes per rank [1, 2, 11, 44, 223, 996, 4145, 13604, 32824, 50348, 40728, 11084, 1], total 154011, connected 142308
+  cover computations 2393728, class incidences 2234560, labelled flats (orbit sum) 2522481093
+  integrality failures 0, multiplicativity failures 0, mu(top) 21746211840
+  time: enumerate 2.5s, total 2.6s, peak RSS 0.16 GB
+k=8: classes per rank [1, 2, 11, 44, 237, 1202, 6423, 30704, 124566, 389480, 870416, 1246648, 957779, 259078, 1], total 3886592, connected 3683371
+  cover computations 74091032, class incidences 71685660, labelled flats (orbit sum) 531693817124
+  integrality failures 0, multiplicativity failures 0, mu(top) 10806327544320
+  time: enumerate 241.8s, total 247.0s, peak RSS 1.88 GB
+ALL CHECKS PASSED

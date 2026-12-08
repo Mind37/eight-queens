@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Eight nonattacking queens: code and data"
+authors:
+  - family-names: Parker
+    given-names: Bill
+    affiliation: Mind37
+type: software
+license: MIT
+repository-code: "https://github.com/Mind37/eight-queens"
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - nonattacking queens
+  - generating function
+  - linear recurrence
+  - Ehrhart quasipolynomial
+  - intersection lattice
+  - OEIS A252593

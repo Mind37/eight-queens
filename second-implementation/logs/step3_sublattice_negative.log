@@ -1,0 +1,8 @@
+dim 2 x:0000 y:0000 d:0000 a:0000  verts 4 simp 2 faces 11 pts 13 maxden 2 0.1ms FAIL n=2:2!=4 n=3:6!=9 n=4:8!=16 n=5:15!=25
+dim 3 x:0000 y:0110 d:0110 a:0110  verts 8 simp 6 faces 51 pts 77 maxden 2 0.1ms FAIL n=2:4!=8 n=3:18!=27 n=4:32!=64 n=5:75!=125
+dim 3 x:0110 y:0123 d:0101 a:0122  verts 8 simp 6 faces 51 pts 81 maxden 6 0.3ms FAIL n=2:2!=4 n=3:6!=9 n=4:11!=22 n=5:23!=41
+dim 4 x:0000 y:0122 d:0122 a:0122  verts 16 simp 24 faces 299 pts 613 maxden 2 0.4ms FAIL n=2:8!=16 n=3:54!=81 n=4:128!=256 n=5:375!=625
+dim 4 x:0122 y:0023 d:0121 a:0103  verts 12 simp 19 faces 227 pts 543 maxden 4 0.6ms FAIL n=2:4!=8 n=3:20!=37 n=4:56!=112 n=5:145!=269
+dim 5 x:0000 y:0123 d:0123 a:0123  verts 32 simp 120 faces 2163 pts 6269 maxden 2 3.1ms FAIL n=2:16!=32 n=3:162!=243 n=4:512!=1024 n=5:1875!=3125
+dim 5 x:0122 y:0123 d:0020 a:0123  verts 20 simp 60 faces 1107 pts 2991 maxden 2 2.2ms FAIL n=2:10!=20 n=3:84!=135 n=4:272!=544 n=5:925!=1625
+tested 7, failed 7

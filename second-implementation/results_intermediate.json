@@ -1,0 +1,119 @@
+{
+ "note": "clean-room intermediate results; see NOTES.md \u00a76",
+ "classes": {
+  "1": {
+   "classes_all_flats": 1,
+   "connected_classes": 1,
+   "labelled_flats": 1,
+   "labelled_connected_flats": 1,
+   "connected_classes_by_dim": {
+    "2": 1
+   }
+  },
+  "2": {
+   "classes_all_flats": 4,
+   "connected_classes": 3,
+   "labelled_flats": 6,
+   "labelled_connected_flats": 5,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 2
+   }
+  },
+  "3": {
+   "classes_all_flats": 14,
+   "connected_classes": 10,
+   "labelled_flats": 93,
+   "labelled_connected_flats": 77,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 4,
+    "4": 5
+   }
+  },
+  "4": {
+   "classes_all_flats": 85,
+   "connected_classes": 63,
+   "labelled_flats": 3027,
+   "labelled_connected_flats": 2613,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 16,
+    "4": 30,
+    "5": 16
+   }
+  },
+  "5": {
+   "classes_all_flats": 632,
+   "connected_classes": 509,
+   "labelled_flats": 178276,
+   "labelled_connected_flats": 160165,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 70,
+    "4": 207,
+    "5": 172,
+    "6": 59
+   }
+  },
+  "6": {
+   "classes_all_flats": 8274,
+   "connected_classes": 7283,
+   "labelled_flats": 17202935,
+   "labelled_connected_flats": 15919769,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 690,
+    "4": 2413,
+    "5": 2600,
+    "6": 1297,
+    "7": 282
+   }
+  },
+  "7": {
+   "classes_all_flats": 154011,
+   "connected_classes": 142308,
+   "labelled_flats": 2522481093,
+   "labelled_connected_flats": 2381640049,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 11084,
+    "4": 40725,
+    "5": 49566,
+    "6": 29805,
+    "7": 9652,
+    "8": 1475
+   }
+  },
+  "8": {
+   "classes_all_flats": 3886592,
+   "connected_classes": 3683371,
+   "labelled_flats": 531693817124,
+   "labelled_connected_flats": 508805418417,
+   "connected_classes_by_dim": {
+    "2": 1,
+    "3": 259078,
+    "4": 957775,
+    "5": 1234782,
+    "6": 823552,
+    "7": 323940,
+    "8": 75635,
+    "9": 8608
+   }
+  }
+ },
+ "ehrhart": {
+  "7": "vertices 3530810, simplices 24491821, open faces 675291217, parallelepiped points 1120663703, max vertex denominator 13 (engine with products), see logs/ehrhart_k7_newengine.log",
+  "8": {
+   "polytopes_counted": 3683371,
+   "vertices": 119334750,
+   "simplices": 1560643895,
+   "open_faces": 53195043927,
+   "parallelepiped_points": 123964850616,
+   "lp_calls": 4767325953,
+   "max_vertex_denominator": 21,
+   "max_denominator_at": "x:01233552 y:01234515 d:01031366 a:01134534",
+   "note": "one polytope per connected class (no merging of identical polytopes); product polytopes counted through their factors, whose vertices/simplices/faces/points are included in the totals"
+  }
+ }
+}

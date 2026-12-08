@@ -1,0 +1,6 @@
+q=2: period bound P=1, compared n=0..5: MATCH
+q=3: period bound P=2, compared n=0..14: MATCH
+q=4: period bound P=6, compared n=0..54: MATCH
+q=5: period bound P=60, compared n=0..660: MATCH
+q=6: period bound P=840, compared n=0..10920: MATCH
+C++ ENGINE, q<=6: ALL MATCH

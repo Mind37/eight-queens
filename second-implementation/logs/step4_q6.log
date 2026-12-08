@@ -1,0 +1,11 @@
+  C_1: bound deg 3, BM on 6 terms -> deg D = 3, deg P = 2, verified on 47 terms (0.0s); D = {1: 3}
+  C_2: bound deg 4, BM on 8 terms -> deg D = 4, deg P = 3, verified on 49 terms (0.0s); D = {1: 4}
+  C_3: bound deg 7, BM on 14 terms -> deg D = 7, deg P = 6, verified on 55 terms (0.0s); D = {1: 5, 2: 2}
+  C_4: bound deg 13, BM on 26 terms -> deg D = 13, deg P = 12, verified on 67 terms (0.0s); D = {1: 6, 2: 3, 3: 2}
+  C_5: bound deg 34, BM on 68 terms -> deg D = 29, deg P = 28, verified on 109 terms (0.0s); D = {1: 7, 2: 4, 3: 3, 4: 2, 5: 2}
+  C_6: bound deg 93, BM on 186 terms -> deg D = 63, deg P = 62, verified on 227 terms (0.0s); D = {1: 8, 2: 5, 3: 4, 4: 3, 5: 3, 6: 2, 7: 2, 8: 2}
+q=6: bound multiplicities {1: 13, 2: 8, 3: 6, 4: 4, 5: 4, 6: 2, 7: 2, 8: 2}; deg D_bound = 81
+  a_6(0..12) = [0, 0, 0, 0, 0, 0, 4, 832, 22708, 312956, 2716096, 17117832, 84871680]
+  a_6: bound deg 81, BM on 162 terms -> deg D = 81, deg P = 80, verified on 203 terms (0.1s); D = {1: 13, 2: 8, 3: 6, 4: 4, 5: 4, 6: 2, 7: 2, 8: 2}
+  reference reference/gf_q6.txt: MATCH
+  total 0.2s

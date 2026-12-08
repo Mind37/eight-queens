@@ -1,0 +1,251 @@
+k=2: 3 classes  (candidates 15, closed 5)  gen 0.0s
+  point-plus-one cross-check OK (k=2): -1
+  point-plus-one cross-check OK (k=2): -1
+  codim 1: 2 classes done at 0.0s
+  codim 2: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 3
+k=2: mobius 0.0s, lower covers enumerated 5
+k=3: 10 classes  (candidates 121, closed 35)  gen 0.0s
+  codim 2: 5 classes done at 0.0s
+  point-plus-one cross-check OK (k=3): -6
+  point-plus-one cross-check OK (k=3): -6
+  codim 3: 4 classes done at 0.0s
+  codim 4: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 54
+k=3: mobius 0.0s, lower covers enumerated 42
+k=4: 63 classes  (candidates 1018, closed 261)  gen 0.0s
+  codim 3: 16 classes done at 0.0s
+  codim 4: 30 classes done at 0.0s
+  point-plus-one cross-check OK (k=4): -162
+  point-plus-one cross-check OK (k=4): -162
+  codim 5: 16 classes done at 0.0s
+  codim 6: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 2838
+k=4: mobius 0.0s, lower covers enumerated 670
+k=5: 509 classes  (candidates 13192, closed 3069)  gen 0.0s
+  codim 4: 59 classes done at 0.0s
+  codim 5: 172 classes done at 0.0s
+  codim 6: 207 classes done at 0.0s
+  point-plus-one cross-check OK (k=5): -11352
+  point-plus-one cross-check OK (k=5): -11352
+  codim 7: 70 classes done at 0.0s
+  codim 8: 1 classes done at 0.2s
+  top mu cross-check (Weisner vs sum identity) OK: 320688
+k=5: mobius 0.2s, lower covers enumerated 20638
+k=6: 7283 classes  (candidates 194703, closed 42827)  gen 0.1s
+  codim 5: 282 classes done at 0.0s
+  codim 6: 1297 classes done at 0.0s
+  codim 7: 2600 classes done at 0.0s
+  codim 8: 2413 classes done at 0.1s
+  point-plus-one cross-check OK (k=6): -1603440
+  point-plus-one cross-check OK (k=6): -1603440
+  codim 9: 690 classes done at 0.8s
+  slow class codim 10 x:000000 y:000000 d:000000 a:000000 : 21.7s, 1216800 covers
+  codim 10: 1 classes done at 22.5s
+  top mu cross-check (Weisner vs sum identity) OK: 65604720
+k=6: mobius 22.5s, lower covers enumerated 1381767
+k=7: 142308 classes  (candidates 4582922, closed 964773)  gen 4.1s
+  codim 6: 1475 classes done at 0.1s
+  codim 7: 9652 classes done at 0.1s
+  codim 8: 29805 classes done at 0.2s
+  codim 9: 49566 classes done at 0.6s
+  slow class codim 10 x:0111111 y:0100000 d:0122222 a:0122222 : 2.8s, 132526 covers
+  slow class codim 10 x:0000000 y:0122222 d:0122222 a:0122222 : 3.2s, 142532 covers
+  slow class codim 10 x:0111111 y:0122222 d:0100000 a:0122222 : 2.9s, 134086 covers
+  slow class codim 10 x:0122222 y:0122222 d:0111111 a:0100000 : 3.1s, 153026 covers
+  slow class codim 10 x:0122222 y:0122222 d:0000000 a:0122222 : 3.1s, 160874 covers
+  codim 10: 40725 classes done at 5.2s
+  slow class codim 11 x:0003333 y:0003333 d:0000000 a:0003333 : 4.1s, 120590 covers
+  slow class codim 11 x:0000000 y:0003333 d:0003333 a:0003333 : 4.5s, 152838 covers
+  slow class codim 11 x:0111111 y:0100000 d:0022222 a:0122222 : 3.4s, 132526 covers
+  slow class codim 11 x:0111111 y:0122222 d:0022222 a:0100000 : 3.6s, 134086 covers
+  slow class codim 11 x:0022222 y:0022222 d:0000000 a:0022222 : 8.1s, 285065 covers
+  slow class codim 11 x:0000000 y:0022222 d:0022222 a:0022222 : 10.9s, 427596 covers
+  point-plus-one cross-check OK (k=7): -393628320
+  slow class codim 11 x:0000000 y:0111111 d:0111111 a:0111111 : 89.7s, 3931054 covers
+  point-plus-one cross-check OK (k=7): -393628320
+  slow class codim 11 x:0111111 y:0111111 d:0000000 a:0111111 : 97.4s, 4407508 covers
+  codim 11: 11084 classes done at 103.9s
+  codim 12: 1 classes done at 103.9s
+k=7: mobius 103.9s, lower covers enumerated 11564358
+k=8: 3683371 classes  (candidates 136702489, closed 27686601)  gen 185.7s
+  codim 7: 8608 classes done at 2.1s
+  codim 8: 75635 classes done at 2.3s
+  codim 9: 323940 classes done at 3.2s
+  codim 10: 823552 classes done at 7.7s
+  slow class codim 11 x:01111111 y:01033333 d:01233333 a:01233333 : 3.9s, 142532 covers
+  slow class codim 11 x:01111111 y:01233333 d:01033333 a:01233333 : 4.2s, 142532 covers
+  slow class codim 11 x:01222222 y:01211111 d:00233333 a:01233333 : 3.9s, 132526 covers
+  slow class codim 11 x:01111111 y:01200000 d:01233333 a:01233333 : 13.0s, 430772 covers
+  slow class codim 11 x:00000000 y:01233333 d:01233333 a:01233333 : 16.4s, 483964 covers
+  slow class codim 11 x:01111111 y:01233333 d:01200000 a:01233333 : 13.7s, 439172 covers
+  slow class codim 11 x:01222222 y:01233333 d:01011111 a:01233333 : 3.8s, 134086 covers
+  slow class codim 11 x:01222222 y:01233333 d:00233333 a:01211111 : 4.4s, 134086 covers
+  slow class codim 11 x:01222222 y:01233333 d:01133333 a:01200000 : 4.3s, 134086 covers
+  slow class codim 11 x:01224444 y:01224444 d:00000000 a:01224444 : 2.3s, 44513 covers
+  slow class codim 11 x:01222222 y:01211111 d:01200000 a:01233333 : 12.5s, 408241 covers
+  slow class codim 11 x:01233333 y:01233333 d:00222222 a:01211111 : 4.9s, 153026 covers
+  slow class codim 11 x:01222222 y:01233333 d:00200000 a:01233333 : 14.5s, 430726 covers
+  slow class codim 11 x:01233333 y:01233333 d:01111111 a:01033333 : 5.4s, 160874 covers
+  slow class codim 11 x:01222222 y:01233333 d:01211111 a:01200000 : 14.3s, 409801 covers
+  slow class codim 11 x:01233333 y:01233333 d:01111111 a:01200000 : 13.5s, 488142 covers
+  slow class codim 11 x:01233333 y:01233333 d:00000000 a:01233333 : 15.7s, 537734 covers
+  codim 11: 1234782 classes done at 48.7s
+  slow class codim 12 x:00000000 y:00233322 d:00233322 a:00233322 : 4.7s, 81336 covers
+  slow class codim 12 x:00004444 y:01111111 d:01114444 a:01114444 : 6.7s, 195994 covers
+  slow class codim 12 x:00000000 y:01104444 d:01104444 a:01104444 : 6.7s, 121856 covers
+  slow class codim 12 x:00004444 y:01114444 d:01111111 a:01114444 : 8.2s, 195994 covers
+  slow class codim 12 x:00033333 y:00222222 d:00233333 a:00233333 : 2.1s, 6 covers
+  slow class codim 12 x:00033333 y:00232222 d:00230000 a:00234444 : 2.1s, 66218 covers
+  slow class codim 12 x:00033333 y:00030000 d:00034444 a:00034444 : 10.5s, 306278 covers
+  slow class codim 12 x:00000000 y:01114444 d:01114444 a:01114444 : 16.5s, 401708 covers
+  slow class codim 12 x:00222222 y:00220000 d:00224444 a:00224444 : 3.4s, 74689 covers
+  slow class codim 12 x:00033333 y:00034444 d:00030000 a:00034444 : 13.0s, 313286 covers
+  slow class codim 12 x:00033333 y:01111111 d:01133333 a:01133333 : 10.8s, 285066 covers
+  slow class codim 12 x:00222222 y:00224444 d:00220000 a:00224444 : 4.3s, 79633 covers
+  slow class codim 12 x:00033333 y:01133333 d:01111111 a:01133333 : 11.7s, 285066 covers
+  slow class codim 12 x:00224444 y:00224444 d:00222222 a:00220000 : 4.1s, 74689 covers
+  slow class codim 12 x:00233322 y:00233322 d:00000000 a:00233322 : 4.8s, 54225 covers
+  slow class codim 12 x:01111111 y:01004444 d:01220000 a:01224444 : 2.6s, 68688 covers
+  slow class codim 12 x:01104444 y:01104444 d:00000000 a:01104444 : 7.5s, 104001 covers
+  slow class codim 12 x:01111111 y:01033333 d:00233333 a:01233333 : 4.5s, 142532 covers
+  slow class codim 12 x:01111111 y:01114444 d:00004444 a:01114444 : 11.8s, 323428 covers
+  slow class codim 12 x:01111111 y:01033333 d:01200000 a:01233333 : 14.0s, 439172 covers
+  slow class codim 12 x:00222222 y:00200000 d:00233333 a:00233333 : 35.6s, 861545 covers
+  slow class codim 12 x:01111111 y:01114444 d:01110000 a:01114444 : 15.6s, 397926 covers
+  slow class codim 12 x:00000000 y:01133333 d:01133333 a:01133333 : 52.4s, 1166828 covers
+  slow class codim 12 x:01111111 y:01220000 d:01004444 a:01224444 : 2.6s, 65880 covers
+  slow class codim 12 x:00222222 y:00233333 d:00200000 a:00233333 : 39.2s, 878345 covers
+  slow class codim 12 x:01111111 y:01200000 d:01033333 a:01233333 : 14.5s, 430772 covers
+  slow class codim 12 x:01111111 y:01224444 d:01004444 a:01220000 : 2.9s, 68688 covers
+  slow class codim 12 x:01111111 y:01133333 d:00033333 a:01133333 : 27.9s, 712660 covers
+  slow class codim 12 x:01111111 y:01233333 d:01033333 a:00233333 : 5.0s, 142532 covers
+  slow class codim 12 x:01111111 y:01233333 d:01033333 a:01200000 : 16.8s, 439172 covers
+  slow class codim 12 x:01114444 y:01114444 d:00004444 a:01111111 : 11.0s, 253172 covers
+  slow class codim 12 x:01114444 y:01114444 d:01110000 a:01111111 : 14.0s, 306278 covers
+  slow class codim 12 x:01114444 y:01133333 d:00030000 a:01134444 : 3.1s, 75842 covers
+  slow class codim 12 x:01114444 y:01133333 d:01130000 a:01131111 : 2.1s, 65162 covers
+  slow class codim 12 x:01114444 y:01114444 d:00000000 a:01114444 : 19.8s, 394574 covers
+  slow class codim 12 x:01111111 y:01133333 d:01100000 a:01133333 : 56.3s, 1317516 covers
+  slow class codim 12 x:01133333 y:01133333 d:00033333 a:01100000 : 2.4s, 5 covers
+  slow class codim 12 x:01133333 y:01134444 d:00030000 a:01114444 : 2.3s, 56882 covers
+  slow class codim 12 x:01133333 y:01133333 d:00033333 a:01111111 : 20.0s, 427598 covers
+  slow class codim 12 x:01222222 y:01211111 d:00033333 a:01233333 : 4.7s, 132526 covers
+  slow class codim 12 x:01222222 y:01211111 d:00233333 a:01033333 : 4.9s, 132526 covers
+  slow class codim 12 x:01222222 y:01211111 d:00233333 a:01133333 : 5.0s, 132526 covers
+  slow class codim 12 x:01222222 y:01211111 d:00233333 a:01200000 : 15.6s, 408241 covers
+  slow class codim 12 x:01222222 y:01211111 d:01100000 a:01233333 : 14.7s, 408241 covers
+  slow class codim 12 x:01222222 y:01211111 d:01133333 a:01200000 : 15.3s, 408241 covers
+  slow class codim 12 x:01133333 y:01133333 d:01100000 a:01111111 : 45.1s, 861545 covers
+  slow class codim 12 x:01133333 y:01133333 d:00000000 a:01133333 : 47.7s, 967929 covers
+  slow class codim 12 x:01222222 y:01224444 d:00004444 a:01221111 : 2.1s, 58752 covers
+  slow class codim 12 x:01222222 y:01224444 d:00220000 a:01114444 : 3.4s, 88120 covers
+  slow class codim 12 x:01222222 y:01224444 d:01001111 a:01220000 : 3.1s, 82770 covers
+  slow class codim 12 x:01222222 y:01233333 d:00033333 a:01211111 : 4.8s, 134086 covers
+  slow class codim 12 x:01222222 y:01233333 d:00233333 a:01011111 : 5.1s, 134086 covers
+  slow class codim 12 x:01222222 y:01233333 d:01011111 a:01133333 : 4.7s, 134086 covers
+  slow class codim 12 x:01222222 y:01233333 d:00200000 a:01133333 : 16.7s, 430726 covers
+  slow class codim 12 x:01222222 y:01233333 d:01011111 a:01200000 : 15.4s, 409801 covers
+  slow class codim 12 x:01233333 y:01233333 d:00222222 a:01011111 : 5.6s, 153026 covers
+  slow class codim 12 x:01111111 y:01222222 d:00222222 a:01222222 : 162.1s, 3931054 covers
+  slow class codim 12 x:01222222 y:01222222 d:00222222 a:01111111 : 191.0s, 4407508 covers
+  slow class codim 12 x:01111111 y:01000000 d:01222222 a:01222222 : 527.1s, 14049696 covers
+  slow class codim 12 x:01111111 y:01222222 d:01000000 a:01222222 : 524.4s, 14179476 covers
+  slow class codim 12 x:00000000 y:01222222 d:01222222 a:01222222 : 581.2s, 14920268 covers
+  slow class codim 12 x:01222222 y:01222222 d:00000000 a:01222222 : 573.1s, 16507264 covers
+  slow class codim 12 x:01222222 y:01222222 d:01111111 a:01000000 : 622.4s, 15796964 covers
+  codim 12: 957775 classes done at 817.3s
+  slow class codim 13 x:00004444 y:01133333 d:01130000 a:01131111 : 2.3s, 65164 covers
+  slow class codim 13 x:00004444 y:01222222 d:01221111 a:01220000 : 2.4s, 66220 covers
+  slow class codim 13 x:00004444 y:01111111 d:01110000 a:01114444 : 20.1s, 508666 covers
+  slow class codim 13 x:00004444 y:01114444 d:01110000 a:01111111 : 23.9s, 496570 covers
+  slow class codim 13 x:00004444 y:00222222 d:00220000 a:00224444 : 25.2s, 598756 covers
+  slow class codim 13 x:00004444 y:00224444 d:00222222 a:00220000 : 30.1s, 605956 covers
+  slow class codim 13 x:00033333 y:00030000 d:00004444 a:00034444 : 25.8s, 641980 covers
+  slow class codim 13 x:00004444 y:00033333 d:00030000 a:00034444 : 32.3s, 704044 covers
+  slow class codim 13 x:00033333 y:00033000 d:00000555 a:00033555 : 13.0s, 299248 covers
+  slow class codim 13 x:00033333 y:00034000 d:00030555 a:00004555 : 2.3s, 66264 covers
+  slow class codim 13 x:00033333 y:00034440 d:00004447 a:00030007 : 2.2s, 66264 covers
+  slow class codim 13 x:00033333 y:00033300 d:00000066 a:00033366 : 14.4s, 291280 covers
+  slow class codim 13 x:00033333 y:00200222 d:00222555 a:00233000 : 5.2s, 138490 covers
+  slow class codim 13 x:00033333 y:00224444 d:00232222 a:00230000 : 2.1s, 65162 covers
+  slow class codim 13 x:00033333 y:00033555 d:00000555 a:00033000 : 15.3s, 298648 covers
+  slow class codim 13 x:00033333 y:00202222 d:00224444 a:00230000 : 12.0s, 309230 covers
+  slow class codim 13 x:00033333 y:00232222 d:00204444 a:00230000 : 3.6s, 99328 covers
+  slow class codim 13 x:00033333 y:00232222 d:00220000 a:00234444 : 3.0s, 66218 covers
+  slow class codim 13 x:00033333 y:01100111 d:01111555 a:01133000 : 4.1s, 97927 covers
+  slow class codim 13 x:00033333 y:01101111 d:01114444 a:01130000 : 8.9s, 214381 covers
+  slow class codim 13 x:00033333 y:01131111 d:01110000 a:01134444 : 2.0s, 48873 covers
+  slow class codim 13 x:00033333 y:00034444 d:00004444 a:00030000 : 33.2s, 657292 covers
+  slow class codim 13 x:00222222 y:00204444 d:00034444 a:00230000 : 2.3s, 70500 covers
+  slow class codim 13 x:00222222 y:00220000 d:00004444 a:00224444 : 16.2s, 387148 covers
+  slow class codim 13 x:00033333 y:01111111 d:01100000 a:01133333 : 38.4s, 878346 covers
+  slow class codim 13 x:00222222 y:00222555 d:00222000 a:00000555 : 10.6s, 237968 covers
+  slow class codim 13 x:00033333 y:01133333 d:01100000 a:01111111 : 45.8s, 861546 covers
+  slow class codim 13 x:00222222 y:00230000 d:00204444 a:00034444 : 2.6s, 66756 covers
+  slow class codim 13 x:00033333 y:00222222 d:00200000 a:00233333 : 79.2s, 1756690 covers
+  slow class codim 13 x:00222222 y:00224444 d:00004444 a:00220000 : 20.5s, 388036 covers
+  slow class codim 13 x:00222222 y:01111000 d:01222111 a:01000555 : 3.3s, 74717 covers
+  slow class codim 13 x:00222222 y:00200000 d:00033333 a:00233333 : 58.2s, 1292318 covers
+  slow class codim 13 x:00222555 y:00233000 d:00033333 a:00200222 : 3.9s, 93646 covers
+  slow class codim 13 x:00222555 y:01222222 d:01111000 a:01000111 : 3.9s, 72485 covers
+  slow class codim 13 x:00222222 y:01011111 d:01133333 a:01200000 : 20.0s, 491315 covers
+  slow class codim 13 x:00224444 y:00004555 d:00220222 a:00222000 : 4.3s, 98202 covers
+  slow class codim 13 x:00224444 y:01222222 d:01001111 a:01110000 : 6.0s, 110333 covers
+  slow class codim 13 x:01104444 y:00004466 d:01101100 a:01100011 : 3.3s, 74202 covers
+  slow class codim 13 x:01101100 y:01100011 d:01104444 a:00004466 : 4.4s, 126142 covers
+  slow class codim 13 x:01111000 y:01000111 d:00222555 a:01222222 : 5.9s, 159647 covers
+  slow class codim 13 x:01111111 y:01004444 d:00224444 a:01220000 : 3.1s, 68688 covers
+  slow class codim 13 x:01111111 y:01033333 d:00233333 a:01200000 : 17.4s, 439172 covers
+  slow class codim 13 x:00222222 y:00233333 d:00033333 a:00200000 : 70.6s, 1317518 covers
+  slow class codim 13 x:01111111 y:01114444 d:00004444 a:01110000 : 43.8s, 841308 covers
+  slow class codim 13 x:01111111 y:01200000 d:01033333 a:00233333 : 17.4s, 430772 covers
+  slow class codim 13 x:01111111 y:01220000 d:00224444 a:01004444 : 2.7s, 65880 covers
+  slow class codim 13 x:01111111 y:01133333 d:00033333 a:01100000 : 124.7s, 2195860 covers
+  slow class codim 13 x:01114444 y:00004555 d:01110111 a:01111000 : 9.7s, 202094 covers
+  slow class codim 13 x:01114444 y:01114000 d:00000555 a:01114111 : 2.3s, 66468 covers
+  slow class codim 13 x:00000000 y:01111000 d:01111000 a:01111000 : 332.3s, 5692672 covers
+  slow class codim 13 x:01114444 y:01114111 d:00004555 a:01111000 : 2.6s, 63192 covers
+  slow class codim 13 x:01114444 y:01114111 d:00000555 a:01114000 : 2.8s, 66468 covers
+  slow class codim 13 x:01114444 y:01114411 d:00000066 a:01114400 : 2.0s, 39676 covers
+  slow class codim 13 x:01114444 y:01114441 d:00000007 a:01114440 : 2.1s, 41004 covers
+  slow class codim 13 x:01114444 y:01133333 d:00030000 a:01104444 : 3.5s, 75842 covers
+  slow class codim 13 x:01114444 y:01133333 d:01101111 a:01130000 : 2.6s, 65162 covers
+  slow class codim 13 x:01114444 y:01222222 d:00220000 a:01004444 : 2.1s, 52875 covers
+  slow class codim 13 x:01114444 y:01220000 d:00222222 a:01001111 : 10.3s, 214381 covers
+  slow class codim 13 x:01133333 y:01130000 d:00004444 a:01131111 : 3.0s, 82774 covers
+  slow class codim 13 x:01133333 y:01131111 d:00004444 a:01130000 : 3.6s, 81454 covers
+  slow class codim 13 x:01133333 y:01131111 d:00034444 a:01110000 : 3.2s, 65164 covers
+  slow class codim 13 x:01133333 y:01131111 d:01104444 a:01110000 : 2.2s, 48872 covers
+  slow class codim 13 x:01222222 y:00230000 d:01104444 a:01014444 : 2.6s, 82344 covers
+  slow class codim 13 x:01133333 y:01200000 d:00222222 a:01011111 : 22.3s, 491315 covers
+  slow class codim 13 x:01222222 y:01211111 d:00033333 a:01200000 : 16.2s, 408241 covers
+  slow class codim 13 x:01222222 y:01211111 d:00233333 a:01100000 : 19.9s, 408241 covers
+  slow class codim 13 x:00033333 y:00033333 d:00000000 a:00033333 : 432.4s, 8292110 covers
+  slow class codim 13 x:01111000 y:01111000 d:00000000 a:01111000 : 354.9s, 5840368 covers
+  slow class codim 13 x:00000000 y:00033333 d:00033333 a:00033333 : 505.5s, 10666134 covers
+  slow class codim 13 x:01111111 y:01000000 d:00222222 a:01222222 : 539.6s, 14049696 covers
+  slow class codim 13 x:01111111 y:01222222 d:00222222 a:01000000 : 598.2s, 14179476 covers
+  slow class codim 13 x:00222222 y:00222222 d:00000000 a:00222222 : 1211.5s, 29840537 covers
+  slow class codim 13 x:00000000 y:00222222 d:00222222 a:00222222 : 1739.2s, 44760804 covers
+  codim 13: 259078 classes done at 2556.6s
+  codim 14: 1 classes done at 2556.6s
+k=8: mobius 2556.6s, lower covers enumerated 282649864
+     2874.71 real     13142.13 user        47.30 sys
+          6522568704  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             8795459  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 145  voluntary context switches
+             5574788  involuntary context switches
+     179351824070011  instructions retired
+      45287277669305  cycles elapsed
+         11684209424  peak memory footprint

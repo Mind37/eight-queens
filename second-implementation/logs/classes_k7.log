@@ -1,0 +1,76 @@
+k=2: 3 classes  (candidates 15, closed 5)  gen 0.0s
+  codim 1: 2 classes done at 0.0s
+  codim 2: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 3
+k=2: mobius 0.0s, lower covers enumerated 5
+k=3: 10 classes  (candidates 121, closed 35)  gen 0.0s
+  codim 2: 5 classes done at 0.0s
+  codim 3: 4 classes done at 0.0s
+  codim 4: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 54
+k=3: mobius 0.0s, lower covers enumerated 42
+k=4: 63 classes  (candidates 1018, closed 261)  gen 0.0s
+  codim 3: 16 classes done at 0.0s
+  codim 4: 30 classes done at 0.0s
+  codim 5: 16 classes done at 0.0s
+  codim 6: 1 classes done at 0.0s
+  top mu cross-check (Weisner vs sum identity) OK: 2838
+k=4: mobius 0.0s, lower covers enumerated 670
+k=5: 509 classes  (candidates 13192, closed 3069)  gen 0.0s
+  codim 4: 59 classes done at 0.0s
+  codim 5: 172 classes done at 0.0s
+  codim 6: 207 classes done at 0.0s
+  codim 7: 70 classes done at 0.0s
+  codim 8: 1 classes done at 0.2s
+  top mu cross-check (Weisner vs sum identity) OK: 320688
+k=5: mobius 0.2s, lower covers enumerated 20638
+k=6: 7283 classes  (candidates 194703, closed 42827)  gen 0.1s
+  codim 5: 282 classes done at 0.0s
+  codim 6: 1297 classes done at 0.0s
+  codim 7: 2600 classes done at 0.0s
+  codim 8: 2413 classes done at 0.1s
+  codim 9: 690 classes done at 0.8s
+  slow class codim 10 x:000000 y:000000 d:000000 a:000000 : 21.9s, 1216800 covers
+  codim 10: 1 classes done at 22.7s
+  top mu cross-check (Weisner vs sum identity) OK: 65604720
+k=6: mobius 22.7s, lower covers enumerated 1381767
+k=7: 142308 classes  (candidates 4582922, closed 964773)  gen 4.6s
+  codim 6: 1475 classes done at 0.1s
+  codim 7: 9652 classes done at 0.1s
+  codim 8: 29805 classes done at 0.2s
+  codim 9: 49566 classes done at 0.7s
+  slow class codim 10 x:0000000 y:0122222 d:0122222 a:0122222 : 3.2s, 142532 covers
+  slow class codim 10 x:0111111 y:0100000 d:0122222 a:0122222 : 2.9s, 132526 covers
+  slow class codim 10 x:0111111 y:0122222 d:0100000 a:0122222 : 2.9s, 134086 covers
+  slow class codim 10 x:0122222 y:0122222 d:0111111 a:0100000 : 3.2s, 153026 covers
+  slow class codim 10 x:0122222 y:0122222 d:0000000 a:0122222 : 3.3s, 160874 covers
+  codim 10: 40725 classes done at 5.5s
+  slow class codim 11 x:0003333 y:0003333 d:0000000 a:0003333 : 4.2s, 120590 covers
+  slow class codim 11 x:0000000 y:0003333 d:0003333 a:0003333 : 4.6s, 152838 covers
+  slow class codim 11 x:0111111 y:0100000 d:0022222 a:0122222 : 3.5s, 132526 covers
+  slow class codim 11 x:0111111 y:0122222 d:0022222 a:0100000 : 3.5s, 134086 covers
+  slow class codim 11 x:0022222 y:0022222 d:0000000 a:0022222 : 8.4s, 285065 covers
+  slow class codim 11 x:0000000 y:0022222 d:0022222 a:0022222 : 11.6s, 427596 covers
+  slow class codim 11 x:0000000 y:0111111 d:0111111 a:0111111 : 103.3s, 3931054 covers
+  slow class codim 11 x:0111111 y:0111111 d:0000000 a:0111111 : 112.9s, 4407508 covers
+  codim 11: 11084 classes done at 120.2s
+  codim 12: 1 classes done at 120.2s
+k=7: mobius 120.2s, lower covers enumerated 11564358
+      147.95 real       346.08 user         1.29 sys
+           723337216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              183152  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  12  voluntary context switches
+              182393  involuntary context switches
+       5067888580118  instructions retired
+       1281274432769  cycles elapsed
+           918996048  peak memory footprint

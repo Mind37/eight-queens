@@ -1,0 +1,13 @@
+  C_8: 200865 precomputed values from data/C2/C_8_values.txt
+  C_1: bound deg 3, BM on 6 terms -> deg D = 3, deg P = 2, verified on 47 terms (0.0s); D = {1: 3}
+  C_2: bound deg 4, BM on 8 terms -> deg D = 4, deg P = 3, verified on 49 terms (0.0s); D = {1: 4}
+  C_3: bound deg 7, BM on 14 terms -> deg D = 7, deg P = 6, verified on 55 terms (0.0s); D = {1: 5, 2: 2}
+  C_4: bound deg 13, BM on 26 terms -> deg D = 13, deg P = 12, verified on 67 terms (0.0s); D = {1: 6, 2: 3, 3: 2}
+  C_5: bound deg 40, BM on 80 terms -> deg D = 29, deg P = 28, verified on 121 terms (0.0s); D = {1: 7, 2: 4, 3: 3, 4: 2, 5: 2}
+  C_6: bound deg 165, BM on 330 terms -> deg D = 63, deg P = 62, verified on 371 terms (0.0s); D = {1: 8, 2: 5, 3: 4, 4: 3, 5: 3, 6: 2, 7: 2, 8: 2}
+  C_7: bound deg 1704, BM on 3408 terms -> deg D = 157, deg P = 156, verified on 3449 terms (0.8s); D = {1: 9, 2: 6, 3: 5, 4: 4, 5: 4, 6: 3, 7: 3, 8: 3, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+  C_8: bound deg 100412, BM on 200824 terms -> deg D = 379, deg P = 378, verified on 200865 terms (54.4s); D = {1: 10, 2: 7, 3: 6, 4: 5, 5: 5, 6: 4, 7: 4, 8: 4, 9: 3, 10: 3, 11: 3, 12: 3, 13: 3, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2}
+q=8: bound multiplicities {1: 17, 2: 12, 3: 10, 4: 8, 5: 8, 6: 6, 7: 6, 8: 6, 9: 4, 10: 4, 11: 4, 12: 4, 13: 4, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2}; deg D_bound = 477
+  a_8(0..12) = [0, 0, 0, 0, 0, 0, 0, 0, 92, 13848, 636524, 14803480, 207667564]
+  a_8: bound deg 477, BM on 954 terms -> deg D = 477, deg P = 476, verified on 995 terms (96.9s); D = {1: 17, 2: 12, 3: 10, 4: 8, 5: 8, 6: 6, 7: 6, 8: 6, 9: 4, 10: 4, 11: 4, 12: 4, 13: 4, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2}
+  total 168.7s
