@@ -8,8 +8,8 @@ D₈ = (1 − x)¹⁷ Φ₂¹² Φ₃¹⁰ Φ₄⁸ Φ₅⁸ Φ₆⁶ Φ₇⁶ �
 has degree 477, so the least order of a linear recurrence for a₈ is 477, as Kotěšovec conjectured (OEIS A252593).
 The numerator P has degree 476.
 
-The paper is in preparation and will be added in `paper/`. The companion result for seven queens, with its paper,
-is at [Mind37/seven-queens](https://github.com/Mind37/seven-queens).
+The paper is in [`paper/eight-queens.pdf`](paper/eight-queens.pdf). The companion result for seven queens is at
+[Mind37/seven-queens](https://github.com/Mind37/seven-queens).
 
 ## Check the result in a second
 
@@ -37,6 +37,7 @@ There are two more checks:
 
 | Path | What it is |
 |---|---|
+| `paper/` | The paper (PDF, LaTeX source, and the Markdown it is built from). |
 | `cpp/canon_flats.cpp` | Classes of flats of the attack arrangement under S_q × V, and their Möbius values by averaged Weisner and class-level cover counts (paper, Sections 5–6). Writes `classes_q<k>.tsv`. |
 | `cpp/ehrhart_engine.cpp` | Exact Ehrhart series of every connected class: block coordinates, integer kernel basis, double description, pulling triangulation, half-open cones, parallelepipeds (Section 7). Writes the per-key numerators of C_k. |
 | `cpp/assemble_gf.cpp`, `python/assemble_gf.py` | Assembly (Section 8): the denominator bound, N_q(n) modulo five primes, CRT, the tail check, and reduction to lowest terms. |
@@ -97,7 +98,8 @@ The second implementation has its own build and run instructions in `second-impl
 
 ## License and citation
 
-Code: MIT License (see `LICENSE`). Data files: CC BY 4.0.
+Code: MIT License (see `LICENSE`). Data files: CC BY 4.0. The paper in `paper/` is © 2026 Bill Parker; it is
+included so the archive is self-contained.
 
 If you use this, please cite the paper and this archive (see `CITATION.cff`).
 
