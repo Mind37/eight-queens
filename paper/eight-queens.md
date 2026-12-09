@@ -603,7 +603,8 @@ we have not attempted it.
 # Code and data availability
 
 The numerator is listed in Appendix B. The programs, run logs and coefficient files are maintained on GitHub at
-`\url{https://github.com/Mind37/eight-queens}`{=latex}. The code is released under the MIT license and the data under
+`\url{https://github.com/Mind37/eight-queens}`{=latex} and archived at Zenodo, doi:10.5281/zenodo.24991427 (all
+versions). The code is released under the MIT license and the data under
 CC BY 4.0. The archive contains both implementations, the brute-force counter, the checks of Section 9, the
 engine's per-key numerators for every $C_k$ (from which the assembly of Section 8 can be repeated in minutes), and a
 standalone script, `verify_result.py`, that checks from the data files alone that $D_8$ is the stated product of

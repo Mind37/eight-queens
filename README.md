@@ -1,5 +1,10 @@
 # Eight nonattacking queens on an n × n board
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991427.svg)](https://doi.org/10.5281/zenodo.24991427)
+
+Archived at Zenodo: [10.5281/zenodo.24991427](https://doi.org/10.5281/zenodo.24991427) always resolves to the latest
+version. Version 1.0.0 is [10.5281/zenodo.24991428](https://doi.org/10.5281/zenodo.24991428).
+
 The exact generating function Σ a₈(n) xⁿ = P(x)/D₈(x), where a₈(n) counts the ways to place eight mutually
 nonattacking queens on an n × n board. The reduced denominator
 
