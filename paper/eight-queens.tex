@@ -53,9 +53,18 @@
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs,longtable}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\tikzset{queen/.pic={
+  \fill[black] (-0.30,-0.32) rectangle (0.30,-0.20);
+  \fill[black] (-0.26,-0.20) -- (-0.34,0.16) -- (-0.15,-0.02) -- (-0.08,0.26) -- (0,0.00) -- (0.08,0.26)
+     -- (0.15,-0.02) -- (0.34,0.16) -- (0.26,-0.20) -- cycle;
+  \foreach \x/\y in {-0.34/0.16,-0.08/0.26,0.08/0.26,0.34/0.16} \fill[black] (\x,\y+0.05) circle (0.055);
+}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
 \theoremstyle{definition}
 \newtheorem{definition}{Definition}
 \theoremstyle{remark}
@@ -126,22 +135,177 @@ exponential formula, Ehrhart series, half-open decomposition.
 
 \section{Introduction}\label{introduction}
 
-For a fixed number \(q\) of queens, let \(a_q(n)\) be the number of ways
-to place \(q\) queens on an \(n \times n\) board so that no two share a
-row, a column or a diagonal. Chaiken, Hanusa and Zaslavsky {[}4{]}
-showed, using the inside-out polytopes of Beck and Zaslavsky {[}2{]},
-that for each \(q\) the function \(a_q(n)\) is a quasipolynomial in
-\(n\) of degree \(2q\). Hence \(\sum_n a_q(n) x^n\) is a rational
-function whose denominator is a product of cyclotomic polynomials, and
-\(a_q\) satisfies a linear recurrence with constant coefficients. The
-least order of such a recurrence is the degree of the reduced
-denominator (Lemma \ref{lem:order}).
+The eight queens puzzle asks for a way to place eight queens on a
+chessboard so that no two attack each other, that is, no two share a
+row, a column or a diagonal. The chess composer Max Bezzel posed it in
+1848. Franz Nauck published all 92 solutions in 1850 and asked the same
+question for \(n\) queens on an \(n \times n\) board, and the problem
+soon drew the attention of Gauss {[}4{]}. It has since become a standard
+example in combinatorics and in computer science, where it is a classic
+exercise in backtracking search. Even so, no formula is known that
+computes the number of solutions for \(n\) queens efficiently: it is
+known exactly only for \(n \le 29\) (OEIS A000170 {[}16{]}), and its
+asymptotic rate of growth was determined only in 2021 {[}17{]}. Bell and
+Stevens {[}4{]} survey the many variants that have been studied.
 
-Kotěšovec {[}9{]} computed many terms of these sequences and conjectured
-their denominators. With Fibonacci numbers \(F_1 = F_2 = 1\),
-\(F_3 = 2, \dots, F_8 = 21\), his pattern for \(q\) queens is
+This paper is about one of those variants, in which the number of queens
+is fixed and the board grows. For a fixed number \(q\) of queens, let
+\(a_q(n)\) be the number of ways to place \(q\) queens on an
+\(n \times n\) board so that no two share a row, a column or a diagonal.
+The classical problem is the diagonal \(q = n\); for example,
+\(a_8(8) = 92\). Figure \ref{fig:board} shows one placement on a larger
+board. For two queens the count is a polynomial,
+\(a_2(n) = n(n-1)(n-2)(3n-1)/6\), which can be found by hand; from three
+queens on it also depends on the residue of \(n\) modulo a period that
+grows with \(q\).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.42]
+\fill[gray!22] (1,11) rectangle +(1,1);
+\fill[gray!22] (3,11) rectangle +(1,1);
+\fill[gray!22] (5,11) rectangle +(1,1);
+\fill[gray!22] (7,11) rectangle +(1,1);
+\fill[gray!22] (9,11) rectangle +(1,1);
+\fill[gray!22] (11,11) rectangle +(1,1);
+\fill[gray!22] (0,10) rectangle +(1,1);
+\fill[gray!22] (2,10) rectangle +(1,1);
+\fill[gray!22] (4,10) rectangle +(1,1);
+\fill[gray!22] (6,10) rectangle +(1,1);
+\fill[gray!22] (8,10) rectangle +(1,1);
+\fill[gray!22] (10,10) rectangle +(1,1);
+\fill[gray!22] (1,9) rectangle +(1,1);
+\fill[gray!22] (3,9) rectangle +(1,1);
+\fill[gray!22] (5,9) rectangle +(1,1);
+\fill[gray!22] (7,9) rectangle +(1,1);
+\fill[gray!22] (9,9) rectangle +(1,1);
+\fill[gray!22] (11,9) rectangle +(1,1);
+\fill[gray!22] (0,8) rectangle +(1,1);
+\fill[gray!22] (2,8) rectangle +(1,1);
+\fill[gray!22] (4,8) rectangle +(1,1);
+\fill[gray!22] (6,8) rectangle +(1,1);
+\fill[gray!22] (8,8) rectangle +(1,1);
+\fill[gray!22] (10,8) rectangle +(1,1);
+\fill[gray!22] (1,7) rectangle +(1,1);
+\fill[gray!22] (3,7) rectangle +(1,1);
+\fill[gray!22] (5,7) rectangle +(1,1);
+\fill[gray!22] (7,7) rectangle +(1,1);
+\fill[gray!22] (9,7) rectangle +(1,1);
+\fill[gray!22] (11,7) rectangle +(1,1);
+\fill[gray!22] (0,6) rectangle +(1,1);
+\fill[gray!22] (2,6) rectangle +(1,1);
+\fill[gray!22] (4,6) rectangle +(1,1);
+\fill[gray!22] (6,6) rectangle +(1,1);
+\fill[gray!22] (8,6) rectangle +(1,1);
+\fill[gray!22] (10,6) rectangle +(1,1);
+\fill[gray!22] (1,5) rectangle +(1,1);
+\fill[gray!22] (3,5) rectangle +(1,1);
+\fill[gray!22] (5,5) rectangle +(1,1);
+\fill[gray!22] (7,5) rectangle +(1,1);
+\fill[gray!22] (9,5) rectangle +(1,1);
+\fill[gray!22] (11,5) rectangle +(1,1);
+\fill[gray!22] (0,4) rectangle +(1,1);
+\fill[gray!22] (2,4) rectangle +(1,1);
+\fill[gray!22] (4,4) rectangle +(1,1);
+\fill[gray!22] (6,4) rectangle +(1,1);
+\fill[gray!22] (8,4) rectangle +(1,1);
+\fill[gray!22] (10,4) rectangle +(1,1);
+\fill[gray!22] (1,3) rectangle +(1,1);
+\fill[gray!22] (3,3) rectangle +(1,1);
+\fill[gray!22] (5,3) rectangle +(1,1);
+\fill[gray!22] (7,3) rectangle +(1,1);
+\fill[gray!22] (9,3) rectangle +(1,1);
+\fill[gray!22] (11,3) rectangle +(1,1);
+\fill[gray!22] (0,2) rectangle +(1,1);
+\fill[gray!22] (2,2) rectangle +(1,1);
+\fill[gray!22] (4,2) rectangle +(1,1);
+\fill[gray!22] (6,2) rectangle +(1,1);
+\fill[gray!22] (8,2) rectangle +(1,1);
+\fill[gray!22] (10,2) rectangle +(1,1);
+\fill[gray!22] (1,1) rectangle +(1,1);
+\fill[gray!22] (3,1) rectangle +(1,1);
+\fill[gray!22] (5,1) rectangle +(1,1);
+\fill[gray!22] (7,1) rectangle +(1,1);
+\fill[gray!22] (9,1) rectangle +(1,1);
+\fill[gray!22] (11,1) rectangle +(1,1);
+\fill[gray!22] (0,0) rectangle +(1,1);
+\fill[gray!22] (2,0) rectangle +(1,1);
+\fill[gray!22] (4,0) rectangle +(1,1);
+\fill[gray!22] (6,0) rectangle +(1,1);
+\fill[gray!22] (8,0) rectangle +(1,1);
+\fill[gray!22] (10,0) rectangle +(1,1);
+\fill[red!16] (2,11) rectangle +(1,1);
+\fill[red!34] (7,11) rectangle +(1,1);
+\fill[red!16] (3,10) rectangle +(1,1);
+\fill[red!16] (7,10) rectangle +(1,1);
+\fill[red!16] (11,10) rectangle +(1,1);
+\fill[red!16] (4,9) rectangle +(1,1);
+\fill[red!34] (7,9) rectangle +(1,1);
+\fill[red!16] (10,9) rectangle +(1,1);
+\fill[red!16] (5,8) rectangle +(1,1);
+\fill[red!16] (7,8) rectangle +(1,1);
+\fill[red!16] (9,8) rectangle +(1,1);
+\fill[red!16] (6,7) rectangle +(1,1);
+\fill[red!34] (7,7) rectangle +(1,1);
+\fill[red!16] (8,7) rectangle +(1,1);
+\fill[red!34] (0,6) rectangle +(1,1);
+\fill[red!16] (1,6) rectangle +(1,1);
+\fill[red!34] (2,6) rectangle +(1,1);
+\fill[red!16] (3,6) rectangle +(1,1);
+\fill[red!34] (4,6) rectangle +(1,1);
+\fill[red!16] (5,6) rectangle +(1,1);
+\fill[red!34] (6,6) rectangle +(1,1);
+\fill[red!34] (8,6) rectangle +(1,1);
+\fill[red!16] (9,6) rectangle +(1,1);
+\fill[red!34] (10,6) rectangle +(1,1);
+\fill[red!16] (11,6) rectangle +(1,1);
+\fill[red!16] (6,5) rectangle +(1,1);
+\fill[red!34] (7,5) rectangle +(1,1);
+\fill[red!16] (8,5) rectangle +(1,1);
+\fill[red!16] (5,4) rectangle +(1,1);
+\fill[red!16] (7,4) rectangle +(1,1);
+\fill[red!16] (9,4) rectangle +(1,1);
+\fill[red!16] (4,3) rectangle +(1,1);
+\fill[red!34] (7,3) rectangle +(1,1);
+\fill[red!16] (10,3) rectangle +(1,1);
+\fill[red!16] (3,2) rectangle +(1,1);
+\fill[red!16] (7,2) rectangle +(1,1);
+\fill[red!16] (11,2) rectangle +(1,1);
+\fill[red!16] (2,1) rectangle +(1,1);
+\fill[red!34] (7,1) rectangle +(1,1);
+\fill[red!16] (1,0) rectangle +(1,1);
+\fill[red!16] (7,0) rectangle +(1,1);
+\draw[gray!70] (0,0) rectangle (12,12);
+\pic[scale=0.42] at (3.5,11.5) {queen};
+\pic[scale=0.42] at (5.5,10.5) {queen};
+\pic[scale=0.42] at (11.5,8.5) {queen};
+\pic[scale=0.42] at (7.5,6.5) {queen};
+\pic[scale=0.42] at (0.5,4.5) {queen};
+\pic[scale=0.42] at (9.5,3.5) {queen};
+\pic[scale=0.42] at (10.5,1.5) {queen};
+\pic[scale=0.42] at (2.5,0.5) {queen};
+\end{tikzpicture}
+\caption{Eight nonattacking queens on a $12 \times 12$ board, one of the $a_8(12) = 207{,}667{,}564$ placements.
+The shaded squares are those attacked by the queen at their crossing: its row, its column and its two diagonals.
+No other queen stands on them. This paper gives $a_8(n)$ for every $n$.}
+\label{fig:board}
+\end{figure}
+
+Chaiken, Hanusa and Zaslavsky {[}6{]} showed, using the inside-out
+polytopes of Beck and Zaslavsky {[}3{]}, that for each \(q\) the
+function \(a_q(n)\) is a quasipolynomial in \(n\) of degree \(2q\).
+Hence \(\sum_n a_q(n) x^n\) is a rational function whose denominator is
+a product of cyclotomic polynomials, and \(a_q\) satisfies a linear
+recurrence with constant coefficients. The least order of such a
+recurrence is the degree of the reduced denominator (Lemma
+\ref{lem:order}).
+
+Kotěšovec {[}12{]} computed many terms of these sequences and
+conjectured their denominators. With Fibonacci numbers
+\(F_1 = F_2 = 1\), \(F_3 = 2, \dots, F_8 = 21\), his pattern for \(q\)
+queens is
 \[D_q(x) = (1-x)^{2q+1} \prod_{k=3}^{q} \prod_{m = F_{k-1}+1}^{F_k} \Phi_m(x)^{2(q-k+1)},\]
-with these degrees (OEIS A178717 {[}13{]}):
+with these degrees (OEIS A178717 {[}16{]}):
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lrrrrrrrr@{}}
@@ -156,7 +320,7 @@ with these degrees (OEIS A178717 {[}13{]}):
 }
 
 For \(q \le 6\) the generating functions are in the OEIS, and the case
-\(q = 7\) (order 197) was settled in {[}12{]}. For \(q = 8\) the OEIS
+\(q = 7\) (order 197) was settled in {[}15{]}. For \(q = 8\) the OEIS
 entry A252593 records order 477 as conjectured, with the 17 terms
 \(a_8(1), \dots, a_8(17)\) and the asymptotic formula
 \[a_8(n) = \frac{n^{16}}{40320} - \frac{n^{15}}{432} + \frac{221\, n^{14}}{2160} + O(n^{13}).\]
@@ -170,6 +334,21 @@ Hence the least order of an eventual linear recurrence satisfied by $a_8$ is 477
 conjectured denominator.
 \end{theorem}
 
+\begin{corollary}\label{cor:period}
+For all $n \ge 0$, $a_8(n)$ is a quasipolynomial in $n$ of degree 16 whose minimal period is
+\[
+\operatorname{lcm}(1, 2, \dots, 21) = 232{,}792{,}560.
+\]
+\end{corollary}
+
+\begin{proof}
+Since $\deg P < \deg D_8$, partial fractions give $a_8(n) = \sum_\zeta p_\zeta(n)\,\zeta^n$ for all $n \ge 0$,
+the sum running over the roots $\zeta$ of $D_8$, with nonzero polynomials $p_\zeta$ because $P/D_8$ is in lowest
+terms; $p_1$ has degree $17 - 1 = 16$. The functions $n^j \zeta^n$ are linearly independent, so a period $T$ must
+satisfy $\zeta^T = 1$ for every root $\zeta$, and the least such $T$ is the least common multiple of the orders
+$m = 1, \dots, 21$ of the roots.
+\end{proof}
+
 The theorem is computer-assisted. Sections 3--8 give the argument: each
 step is a lemma with a proof, and the computation carries out the steps
 whose inputs are too large for hand calculation. Section 9 describes the
@@ -177,7 +356,7 @@ computation and its checks, including a second implementation that
 shares no code and almost no design choices with the first and
 reproduces the identical \(P\) and \(D_8\).
 
-\textbf{The method.} The seven-queen computation {[}12{]} sorted the
+\textbf{The method.} The seven-queen computation {[}15{]} sorted the
 queens by row and worked with gap vectors; at eight queens its cost
 projected to months. Here we return to the original inclusion--exclusion
 over the flats of the attack arrangement in \(\mathbb{R}^{16}\). There
@@ -201,9 +380,9 @@ ways:
 Each class then contributes an exact Ehrhart series of a polytope of
 dimension at most 9 (Section 7). The vertex denominators observed in
 these polytopes give a denominator bound of degree 2,380 (Section 8),
-against about 14,400 for the method of {[}12{]} at this size.
+against about 14,400 for the method of {[}15{]} at this size.
 
-As in {[}12{]}, the numerator is the new object: an order-477 recurrence
+As in {[}15{]}, the numerator is the new object: an order-477 recurrence
 needs 477 initial values, and only 17 are listed in the OEIS. The
 rational function \(P/D_8\) gives every \(a_8(n)\), for example the
 60-digit value \(a_8(10^4)\), in a fraction of a second.
@@ -216,7 +395,7 @@ order \(e\)} if there are rational \(c_1, \dots, c_e\) and a threshold
 \(N\) such that \(a(n) = c_1 a(n-1) + \cdots + c_e a(n-e)\) for all
 \(n \ge N\).
 
-\begin{lemma}[{[12, Lemma 1]}]\label{lem:order}
+\begin{lemma}[{[15, Lemma 1]}]\label{lem:order}
 Let $A(x) = \sum_{n \ge 0} a(n) x^n = P(x)/D(x)$ with $P, D \in \mathbb{Q}[x]$, $\gcd(P, D) = 1$ and $D(0) = 1$.
 Then the least order of an eventual recurrence satisfied by $a$ is $\deg D$, and the recurrence of that order
 with characteristic polynomial $x^{\deg D} D(1/x)$ holds for all $n > \deg P$.
@@ -343,7 +522,7 @@ $\mu(F) L_F(n)$ is the product of the blocks' values. Summing over flats in Lemm
 partitions $\pi$ of the queens,
 $$N_q(n) = \sum_{\pi} \prod_{B \in \pi} C_{|B|}(n),$$
 which is the exponential formula
-[14, Cor. 5.1.6]. The recursion follows by singling out the block containing queen 1.
+[18, Cor. 5.1.6]. The recursion follows by singling out the block containing queen 1.
 \end{proof}
 
 So \(C_1, \dots, C_7\) determine \(N_1, \dots, N_7\), and \(N_8\) needs
@@ -428,7 +607,7 @@ the sum over the lower covers $x$ of $F$.
 \end{lemma}
 
 \begin{proof}
-Weisner's theorem [14, Cor. 3.9.3] states that for an atom $h \le F$ of a finite lattice,
+Weisner's theorem [18, Cor. 3.9.3] states that for an atom $h \le F$ of a finite lattice,
 $\sum_{x : x \vee h = F} \mu(\hat 0, x) = 0$. In a geometric lattice, if $h \not\le x$ and $x \vee h = F$ then $x \lessdot F$
 (semimodularity), and conversely every lower cover $x$ of $F$ with $h \not\le x$ has $x \vee h = F$; the only other
 term is $x = F$. Hence $\mu(F) = -\sum_{x \lessdot F,\ h \not\le x} \mu(x)$. Average over the $|M_F|$ atoms $h \le F$:
@@ -447,12 +626,15 @@ Both sides count the pairs $(x', F')$ with $x' \in [x]$, $F' \in [F]$ and $x' \l
 $x'$; group elements preserve covering, so both counts are constant on classes.
 \end{proof}
 
-A connected flat may have disconnected lower covers. Removing one
-hyperplane from \(M_F\) can disconnect \(F\) into at most two
-components, and the \(\mu\) of a disconnected flat is the product of its
-components' values (Lemma \ref{lem:product}), taken from the tables for
-fewer queens. So every class's \(\mu\) follows from upper covers only
-(at most 112 per representative), processed by increasing rank.
+A connected flat may have disconnected lower covers, but not very
+disconnected ones. If \(x \lessdot F\), then \(F = x \vee h\) for any
+hyperplane \(h \le F\) with \(h \not\le x\). The hyperplane \(h\) is a
+single pair equation, so it joins at most two components of \(x\); hence
+if \(F\) is connected, \(x\) has at most two components. The \(\mu\) of
+a disconnected flat is the product of its components' values (Lemma
+\ref{lem:product}), taken from the tables for fewer queens. So every
+class's \(\mu\) follows from upper covers only (at most 112 per
+representative), processed by increasing rank.
 
 Checks:
 
@@ -526,13 +708,13 @@ rational polytope: \(K\lambda_0 = \tfrac12\mathbf{1}\) for some
 \[C = \{(\lambda, t) \in \mathbb{R}^{d+1} : 0 \le K\lambda \le t\mathbf{1}\}.\]
 \(C\) is pointed and full-dimensional because \(Q\) is bounded and
 full-dimensional, and its extreme rays, computed exactly by the
-double-description method {[}10{]}, are \((t v, t)\) for the vertices
+double-description method {[}13{]}, are \((t v, t)\) for the vertices
 \(v\) of \(Q\); for a primitive integer ray, \(t\) is the
 \emph{denominator} of the vertex \(v\) in the lattice. The largest
 vertex denominator over all eight-queen polytopes is \(21 = F_8\).
 
 \textbf{Triangulation.} \(C\) is triangulated into simplicial cones
-spanned by extreme rays by a pulling triangulation {[}6, Sect. 4.3{]}:
+spanned by extreme rays by a pulling triangulation {[}9, Sect. 4.3{]}:
 for a face \(G\) with least-numbered ray \(v\), if \(G\) is simplicial
 it is its own triangulation; otherwise join \(v\) to the triangulations
 of the facets of \(G\) not containing \(v\). Facets are found
@@ -541,7 +723,7 @@ drops by exactly one), and each face is triangulated once and memoised,
 so shared faces receive the same triangulation and the pieces meet
 properly.
 
-\begin{lemma}[half-open decomposition, after Köppe and Verdoolaege {[8]}]\label{lem:halfopen}
+\begin{lemma}[half-open decomposition, after Köppe and Verdoolaege {[11]}]\label{lem:halfopen}
 Let $C = \bigcup_\sigma \sigma$ be a triangulation into full-dimensional simplicial cones, and let $y \in
 \operatorname{int} C$ satisfy $\langle \nu, y \rangle \ne 0$ for every inner facet normal $\nu$ of every $\sigma$. Let
 $\tilde\sigma$ be $\sigma$ with every facet $i$ with $\langle \nu_i, y \rangle < 0$ removed. Then $C$ is the
@@ -617,7 +799,7 @@ $$\deg D_{\mathrm{bound}} = 17 \sum_{m=1}^{21}\varphi(m) = 17 \cdot 140 = 2{,}38
 \end{lemma}
 
 \begin{proof}
-By Ehrhart's theorem for rational polytopes [1, Ch. 3], [14, Sect. 4.6], $\#(tQ \cap \mathbb{Z}^d)$ is a quasipolynomial in
+By Ehrhart's theorem for rational polytopes [2, Ch. 3], [18, Sect. 4.6], $\#(tQ \cap \mathbb{Z}^d)$ is a quasipolynomial in
 $t \ge 0$, so $E_F$ is a proper rational function. Its poles are among the zeros of the denominators of its
 representation in Lemma \ref{lem:par}, i.e. at roots of unity whose order divides a vertex denominator of $Q$. Hence,
 for $n \ge 1$, $C_k(n) = \sum_\zeta p_\zeta(n) \zeta^n$ with $\operatorname{ord}\zeta$ dividing an element of
@@ -627,7 +809,7 @@ terms $p(n)\zeta^n$ and $p'(n)\zeta'^n$ is $(pp')(n) (\zeta\zeta')^n$, where $\o
 $\operatorname{lcm}(\operatorname{ord}\zeta, \operatorname{ord}\zeta')$ and the degrees add, to at most
 $\sum (k_r + 1) \le 2q$. So for $n \ge 1$, $a_q(n) = N_q(n)/q!$ agrees with a quasipolynomial
 $\sum_\zeta p_\zeta(n)\zeta^n$ with $\operatorname{ord}\zeta \in \mathcal{R}$ and $\deg p_\zeta \le 2q$, whose generating
-function is $R(x)/D_{\mathrm{bound}}(x)$ with $\deg R < \deg D_{\mathrm{bound}}$ [14, Prop. 4.4.1]. Since $a_q(0)$ may
+function is $R(x)/D_{\mathrm{bound}}(x)$ with $\deg R < \deg D_{\mathrm{bound}}$ [18, Prop. 4.4.1]. Since $a_q(0)$ may
 differ from the quasipolynomial's value at 0, $\sum a_q(n)x^n = R/D_{\mathrm{bound}} + c$ for a constant $c$, which gives the
 stated form. For $q = 8$ the computed sets $\mathcal{M}_k$ give $\mathcal{R} = \{1, \dots, 21\}$.
 \end{proof}
@@ -643,27 +825,29 @@ $a_q(0), \dots, a_q(B)$.
 \end{proof}
 
 \textbf{Exact coefficients.} The program evaluates \(N_8(n)\) for
-\(n = 0, \dots, 4{,}762 = 2B + 2\) modulo five primes near \(2^{61}\),
-each proved prime by a deterministic Miller--Rabin test, by expanding
-every \(C_k\) from its keys and applying the recursion of Proposition
-\ref{prop:exp}.
+\(n = 0, \dots, 4{,}762 = 2B + 2\) modulo the five largest primes below
+\(2^{61}\),
+\[2^{61} - 1, \quad 2^{61} - 31, \quad 2^{61} - 45, \quad 2^{61} - 229, \quad 2^{61} - 259,\]
+by expanding every \(C_k\) from its keys and applying the recursion of
+Proposition \ref{prop:exp}. The program finds them by a Miller--Rabin
+test with the twelve prime bases \(2, 3, \dots, 37\), which is
+deterministic for all integers below \(3.1 \cdot 10^{23}\). The product
+of the five primes exceeds \(2^{304}\).
 
 \begin{lemma}\label{lem:crt}
-Let $S_k$ be the sum of the absolute values of all numerator coefficients of $C_k$. Then
-$$|C_k(n)| \le \frac{S_k\,(n+k+1)^{k+1}}{(k+1)!},$$
-and for $n \le 4{,}762$ the recursion gives $|N_8(n)| < 2^{195.5}$, less than half the product of the five primes.
-So the Chinese remainder theorem recovers each $N_8(n)$ exactly.
+For every $n$, $0 \le N_8(n) \le n^{16}$. In particular $N_8(n) < 2^{195.5}$ for $n \le 4{,}762$, less than half
+the product of the five primes, so the Chinese remainder theorem recovers each $N_8(n)$ exactly.
 \end{lemma}
 
 \begin{proof}
-A key of $C_k$ has at most $\dim + 1 \le k+2$ factors $1 - z^m$, and the coefficient of $z^j$ in
-$1/\prod_{i \le r}(1-z^{m_i})$ is the number of $c \in \mathbb{Z}_{\ge 0}^r$ with $\sum m_i c_i = j$. Since every
-$m_i \ge 1$, such a $c$ is determined by $c_1, \dots, c_{r-1}$, which satisfy $\sum_{i<r} c_i \le j$; so the coefficient is
-at most $\binom{j + r - 1}{r - 1}$, and $j \le n - 1$. With $r \le k+2$ and the extra factor $z$,
-$$|C_k(n)| \le S_k \binom{n + k}{k + 1} \le \frac{S_k\,(n+k+1)^{k+1}}{(k+1)!}.$$
-The bound on $N_8$ follows by applying the triangle inequality to the recursion, using
-the computed $S_k$.
+$N_8(n)$ counts placements of eight labelled queens on distinct squares, and each is one of the $(n^2)^8$
+assignments of the eight queens to squares. Finally $16 \log_2 4762 < 195.48$.
 \end{proof}
+
+The program chose the number of primes from a cruder estimate, by the
+triangle inequality applied to the recursion with the sums of absolute
+values of the numerator coefficients of the \(C_k\); the lemma shows
+that five primes suffice.
 
 Each \(N_8(n)\) is divisible by \(8!\), which gives \(a_8(n)\). By Lemma
 \ref{lem:terms} the first \(B + 1 = 2{,}381\) terms determine
@@ -680,7 +864,7 @@ exactly. What remains is \(P/D_8\) with \(\deg D_8 = 477\), and no
 remaining \(\Phi_m\) divides \(P\), so \(\gcd(P, D_8) = 1\). That last
 fact also has a short certificate:
 
-\begin{lemma}[{[12, Lemma 4]}]\label{lem:witness}
+\begin{lemma}[{[15, Lemma 4]}]\label{lem:witness}
 $P$ has integer coefficients. If there are a prime $p$ and an integer $r$ with $\Phi_m(r) \equiv 0$ and
 $P(r) \not\equiv 0 \pmod p$, then $\Phi_m \nmid P$ in $\mathbb{Q}[x]$.
 \end{lemma}
@@ -751,8 +935,8 @@ checks; the numerators are accumulated exactly.
 \item
   Every smaller case: the same program reproduces the generating
   functions for \(q = 2, \dots, 6\) (equal to those in the OEIS) and the
-  proved seven-queen result {[}12{]} exactly, by a different method from
-  {[}12{]}; for \(q = 7\) the quasipolynomials agree at every
+  proved seven-queen result {[}15{]} exactly, by a different method from
+  {[}15{]}; for \(q = 7\) the quasipolynomials agree at every
   \(n \le 15 \cdot 360{,}360\), which suffices for equality.
 \item
   A rerun with different choices in the triangulation and the
@@ -791,7 +975,7 @@ checks; the numerators are accumulated exactly.
 \item
   Write \(a_8(n) = \sum_i \gamma_i n^{16-i}\) for the quasipolynomial.
   The top coefficients from \(P/D_8\) equal the closed formulas of
-  Chaiken, Hanusa and Zaslavsky {[}5, Cor. 5.1{]} at \(q = 8\) (the
+  Chaiken, Hanusa and Zaslavsky {[}8, Cor. 5.1{]} at \(q = 8\) (the
   first three are Kotěšovec's asymptotic terms):
 
   {\def\LTcaptype{none} % do not increment counter
@@ -816,14 +1000,14 @@ checks; the numerators are accumulated exactly.
   \endhead
   \bottomrule\noalign{}
   \endlastfoot
-  from \(P/D_8\) and from {[}5{]} & \(1/40320\) & \(-1/432\) &
+  from \(P/D_8\) and from {[}8{]} & \(1/40320\) & \(-1/432\) &
   \(221/2160\) & \(-18439/6480\) \\
   \end{longtable}
   }
 
   By the pole orders of \(D_8\), \(\gamma_0, \dots, \gamma_4\) are
   constant in \(n\) and \(\gamma_5\) has period 2, as proved there.
-  Their structure theorem {[}3, Thm. 5.1{]} expresses \(8!\,\gamma_4\)
+  Their structure theorem {[}5, Thm. 5.1{]} expresses \(8!\,\gamma_4\)
   through five unknown constants. Solving for them from the cases
   \(q = 3, \dots, 7\) predicts \(\gamma_4(8) = 1084549/19440\), which is
   the value from \(P/D_8\).
@@ -852,7 +1036,7 @@ Second program
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Classes & upper covers, rank by rank & canonical augmentation {[}11{]},
+Classes & upper covers, rank by rank & canonical augmentation {[}14{]},
 adding one queen at a time inside connected flats \\
 Canonical form & colour refinement, then relabellings & its own
 individualisation--refinement on a graph of queens and partition
@@ -865,21 +1049,37 @@ form \\
 Vertices & double description & enumeration of tight bases \\
 Triangulation & pulling & placing \\
 Double counting & half-open cones & relative interiors of all faces of
-the triangulation {[}14, Sect. 4.6{]} \\
+the triangulation {[}18, Sect. 4.6{]} \\
 Parallelepiped points & Hermite normal form & Smith normal form \\
 Coincident queens & merged & not merged \\
 Assembly & five primes and CRT & exact big integers \\
 Lowest terms & division by cyclotomic factors & Berlekamp--Massey
-{[}7{]}, with the number of terms justified by its own bound \\
+{[}10{]}, with the number of terms justified by its own bound \\
 \end{longtable}
 }
 
 For the two classes in which seven queens share a square and the eighth
 shares exactly one line with them, where the cover enumeration was too
-slow, it proved and used \[\mu(F) = -(k-1)\,\mu(\hat 1_{k-1})\] by the
-finite-field method (the characteristic polynomial of the localisation
-factors as \(\chi_{\mathcal{A}_{k-1}}(t)(t - k + 1)t\)), checked against
-Weisner's value for \(k \le 7\).
+slow, it used a short lemma instead. Let \(\mathcal{A}_{k-1}\) be the
+attack arrangement of \(k - 1\) labelled queens and \(\hat 1_{k-1}\) its
+top flat, on which all \(k - 1\) queens share one square. If \(k - 1\)
+queens share a square and queen \(v\) shares exactly one line, with
+coordinate \(\ell\), with them, then
+\[\mu(F) = -(k-1)\,\mu(\hat 1_{k-1}).\] The interval \([\hat 0, F]\) is
+the lattice of the hyperplanes containing \(F\): those of
+\(\mathcal{A}_{k-1}\) on the other queens, and the \(k - 1\) hyperplanes
+\(\ell(v) = \ell(i)\). By the finite-field method {[}1{]}, for all
+sufficiently large primes \(p\) its characteristic polynomial
+\(\chi(p)\) is the number of points of \(\mathbb{F}_p^{2k}\) on none of
+these hyperplanes. In such a point the other queens form a configuration
+counted by \(\chi_{\mathcal{A}_{k-1}}(p)\), and their values of \(\ell\)
+are distinct, so \(\ell(v)\) has \(p - (k-1)\) choices and the second
+coordinate of \(v\) has \(p\). Hence
+\(\chi(t) = \chi_{\mathcal{A}_{k-1}}(t)\,(t - k + 1)\,t\). Since
+\(\chi(t) = \sum_X \mu(X)\, t^{\dim X}\), the lowest-degree terms on the
+two sides are \(\mu(F)\,t^3\) and \(-(k-1)\,\mu(\hat 1_{k-1})\,t^3\).
+The program checks the lemma against Weisner's value for every
+\(k \le 7\).
 
 It used 1.56 billion simplicial cones, \(5.3 \cdot 10^{10}\) open faces
 and \(1.24 \cdot 10^{11}\) parallelepiped points, about three hours in
@@ -887,13 +1087,29 @@ all. Its class counts for every \(k \le 8\), its count of labelled flats
 and its largest vertex denominator (21) agree with the first program,
 and its \(P\) and \(D_8\) are identical, coefficient by coefficient.
 
+Its certification is its own. It computed every \(C_k(n)\) in exact
+integers and reduced each \(C_k\) to lowest terms by Berlekamp--Massey
+over \(\mathbb{Q}\), on twice the degree of a pole bound read off the
+engine's own denominators (for \(C_8\), 200,824 terms against a bound of
+degree 100,412). From the pole orders of the reduced \(C_k\) it derived
+a bound \(B'\) for the denominator of \(\sum a_8(n)x^n\), by the
+argument of Lemma \ref{lem:bound}; it came out at degree 477. A sequence
+whose generating function is a proper fraction with denominator of
+degree at most \(B'\) is determined, together with that reduced
+fraction, by its first \(2B'\) terms {[}10{]}, so Berlekamp--Massey on
+\(2B' = 954\) exact terms returns \(D_8\), and \(P\) follows by one
+multiplication. The program then checked that the recurrence holds on
+995 terms, that \(D_8\) factors into the \(\Phi_m\) within the exponents
+of \(B'\), and, by exact division over \(\mathbb{Q}\), that no factor of
+\(D_8\) divides \(P\).
+
 \section{Discussion}\label{discussion}
 
 \textbf{Kotěšovec's pattern} holds for every \(q\) now computed: for
 \(q = 2, \dots, 8\) the reduced denominators equal \(D_q\), with the
 degrees in the table of the introduction. The largest vertex denominator
 of the connected \(k\)-queen polytopes is \(F_k\) for every \(k \le 8\)
-(the table in Section 8). Chaiken, Hanusa and Zaslavsky {[}5, Part IV{]}
+(the table in Section 8). Chaiken, Hanusa and Zaslavsky {[}7{]}
 construct configurations with Fibonacci denominators, which give lower
 bounds; that \(F_k\) is the largest is conjectured. We have not proved
 the pattern in general.
@@ -925,7 +1141,12 @@ of Section 8 can be repeated in minutes), and a standalone script,
 \texttt{verify\_result.py}, that checks from the data files alone that
 \(D_8\) is the stated product of cyclotomic polynomials, that \(P/D_8\)
 reproduces \(a_8(1), \dots, a_8(21)\) and direct counts for small
-boards, and that every witness of Lemma \ref{lem:witness} holds.
+boards, and that every witness of Lemma \ref{lem:witness} holds. That
+script checks the stated result against the archived coefficients; it
+does not repeat the enumeration of Sections 5--7, which requires
+rerunning the programs. The runs reported here are those archived in
+version 1.0.0, doi:10.5281/\allowbreak zenodo.24991428; later versions
+change only the paper and the documentation.
 
 \section*{Acknowledgments}\label{acknowledgments}
 \addcontentsline{toc}{section}{Acknowledgments}
@@ -942,58 +1163,73 @@ responsibility for its content.
 
 \small
 
-{[}1{]} M. Beck and S. Robins, \emph{Computing the Continuous
+{[}1{]} C. A. Athanasiadis, Characteristic polynomials of subspace
+arrangements and finite fields, \emph{Adv. Math.} 122 (1996), 193--233.
+doi:10.1006/aima.1996.0059.
+
+{[}2{]} M. Beck and S. Robins, \emph{Computing the Continuous
 Discretely}, 2nd ed., Springer, 2015.
 
-{[}2{]} M. Beck and T. Zaslavsky, Inside-out polytopes, \emph{Adv.
+{[}3{]} M. Beck and T. Zaslavsky, Inside-out polytopes, \emph{Adv.
 Math.} 205 (2006), 134--162.
 
-{[}3{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
+{[}4{]} J. Bell and B. Stevens, A survey of known results and research
+areas for \(n\)-queens, \emph{Discrete Math.} 309(1) (2009), 1--31.
+doi:10.1016/\allowbreak j.disc.2007.12.043.
+
+{[}5{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
 problem. II. The square board, \emph{J. Algebraic Combin.} 41 (2015),
 619--642. arXiv:1402.4880.
 
-{[}4{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
+{[}6{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
 problem. I. General theory, \emph{Electron. J. Combin.} 21(3) (2014),
 P3.33. arXiv:1303.1879.
 
-{[}5{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
+{[}7{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
+problem. IV. Attacking configurations and their denominators,
+\emph{Discrete Math.} 343(2) (2020), 111649. arXiv:1807.04741.
+
+{[}8{]} S. Chaiken, C. R. H. Hanusa and T. Zaslavsky, A \(q\)-queens
 problem. V. Some of our favorite pieces: queens, bishops, rooks, and
 nightriders, \emph{J. Korean Math. Soc.} 57(6) (2020), 1407--1433.
-arXiv:1609.00853. See also Part IV, Attacking configurations and their
-denominators, \emph{Discrete Math.} 343(2) (2020), 111649.
-arXiv:1807.04741.
+arXiv:1609.00853.
 
-{[}6{]} J. A. De Loera, J. Rambau and F. Santos, \emph{Triangulations:
+{[}9{]} J. A. De Loera, J. Rambau and F. Santos, \emph{Triangulations:
 Structures for Algorithms and Applications}, Springer, 2010.
 
-{[}7{]} J. L. Massey, Shift-register synthesis and BCH decoding,
+{[}10{]} J. L. Massey, Shift-register synthesis and BCH decoding,
 \emph{IEEE Trans. Inform. Theory} 15 (1969), 122--127.
 
-{[}8{]} M. Köppe and S. Verdoolaege, Computing parametric rational
+{[}11{]} M. Köppe and S. Verdoolaege, Computing parametric rational
 generating functions with a primal Barvinok algorithm, \emph{Electron.
 J. Combin.} 15 (2008), R16. arXiv:0705.3651.
 
-{[}9{]} V. Kotěšovec, \emph{Non-attacking chess pieces (chess and
+{[}12{]} V. Kotěšovec, \emph{Non-attacking chess pieces (chess and
 mathematics)}, 6th ed., 2013. Available at
 \url{https://oeis.org/wiki/User:Vaclav_Kotesovec}.
 
-{[}10{]} T. S. Motzkin, H. Raiffa, G. L. Thompson and R. M. Thrall, The
+{[}13{]} T. S. Motzkin, H. Raiffa, G. L. Thompson and R. M. Thrall, The
 double description method, in \emph{Contributions to the Theory of Games
 II}, Princeton University Press, 1953, 51--73.
 
-{[}11{]} B. D. McKay, Isomorph-free exhaustive generation, \emph{J.
+{[}14{]} B. D. McKay, Isomorph-free exhaustive generation, \emph{J.
 Algorithms} 26 (1998), 306--324.
 
-{[}12{]} B. Parker, Seven nonattacking queens on an \(n \times n\)
+{[}15{]} B. Parker, Seven nonattacking queens on an \(n \times n\)
 board: the exact generating function and a minimal recurrence of order
 197, 2026. doi:10.5281/zenodo.24911089.
 
-{[}13{]} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer
-Sequences}, \url{https://oeis.org}: A178717 (denominator degrees),
-A178721 (seven queens) and A252593 (eight queens, with V. Kotěšovec's
-conjectured denominator).
+{[}16{]} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer
+Sequences}, \url{https://oeis.org}: A000170 (\(n\) queens on the
+\(n \times n\) board), A178717 (denominator degrees), A178721 (seven
+queens) and A252593 (eight queens, with V. Kotěšovec's conjectured
+denominator).
 
-{[}14{]} R. P. Stanley, \emph{Enumerative Combinatorics}, vol.~1, 2nd
+{[}17{]} M. Simkin, The number of \(n\)-queens configurations,
+\emph{Adv. Math.} 427 (2023), 109127.
+doi:10.1016/\allowbreak j.aim.2023.109127. arXiv:2107.13460.
+
+{[}18{]} R. P. Stanley, \emph{Enumerative Combinatorics}, vol.~1, 2nd
 ed., Cambridge University Press, 2012; vol.~2, 1999.
 
 \normalsize
@@ -1030,6 +1266,8 @@ $m$ & $p$ & $r$ & $P(r) \bmod p$ & $m$ & $p$ & $r$ & $P(r) \bmod p$ \\
 \end{tabular}
 \end{center}
 
+\newgeometry{margin=0.75in}
+
 \section*{Appendix B: the numerator}\label{appendix-b-the-numerator}
 \addcontentsline{toc}{section}{Appendix B: the numerator}
 
@@ -1038,7 +1276,7 @@ The numerator \(P(x) = \sum_{k=8}^{476} p_k x^k\) of Theorem
 is positive. Together with \(D_8\) it determines \(a_8(n)\) for every
 \(n\).
 
-\begin{tiny}
+\begin{scriptsize}
 \setlength{\tabcolsep}{2pt}
 \begin{longtable}{rr@{\hspace{1.2em}}rr}
 \toprule
@@ -1282,6 +1520,6 @@ $k$ & $p_k$ & $k$ & $p_k$ \\
 476 & 1\,455\,971\,868 & & \\
 \bottomrule
 \end{longtable}
-\end{tiny}
+\end{scriptsize}
 
 \end{document}
