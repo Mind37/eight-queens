@@ -16,7 +16,7 @@ identifiers:
     value: "10.5281/zenodo.24991447"
     description: "Version 1.0.1"
 repository-code: "https://github.com/Mind37/eight-queens"
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-12-08"
 keywords:
   - nonattacking queens

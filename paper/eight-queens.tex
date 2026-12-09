@@ -430,10 +430,13 @@ a flat \(F\) and \(n \ge 0\) let
 board points satisfying the equations of \(F\), whether or not they
 satisfy more.
 
-\begin{lemma}\label{lem:ie}
+\begin{lemma}[{Beck and Zaslavsky [3]; Chaiken, Hanusa and Zaslavsky [6]}]\label{lem:ie}
 The number of ordered placements of $q$ mutually nonattacking queens on the $n \times n$ board is
 $$N_q(n) = q!\,a_q(n) = \sum_{F \in \mathcal{L}_q} \mu(F)\, L_F(n).$$
 \end{lemma}
+
+This is the inside-out polytope formula specialised to the board; we
+include the short proof for completeness.
 
 \begin{proof}
 A point $v \in \{1,\dots,n\}^{2q}$ is a nonattacking ordered placement exactly when it lies on no attack hyperplane.
