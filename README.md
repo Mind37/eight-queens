@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991427.svg)](https://doi.org/10.5281/zenodo.24991427)
 
 Archived at Zenodo: [10.5281/zenodo.24991427](https://doi.org/10.5281/zenodo.24991427) always resolves to the latest
-version. Version 1.0.3 credits Lemma 2 (inclusion–exclusion over flats) to Beck–Zaslavsky and Chaiken–Hanusa–Zaslavsky.
+version. Version 1.0.3, [10.5281/zenodo.25012724](https://doi.org/10.5281/zenodo.25012724), credits Lemma 2 (inclusion–exclusion over flats) to Beck–Zaslavsky and Chaiken–Hanusa–Zaslavsky.
 Version 1.0.2, [10.5281/zenodo.24991812](https://doi.org/10.5281/zenodo.24991812), revises the paper (background, a board figure, corrections from a review, the period
 corollary); code and data are unchanged. Version 1.0.1 is
 [10.5281/zenodo.24991447](https://doi.org/10.5281/zenodo.24991447); version 1.0.0, the one holding the runs reported in the
